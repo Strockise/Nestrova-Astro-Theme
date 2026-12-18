@@ -1,0 +1,59 @@
+---
+/**
+ * Service card (Strapi "Service"): home page services list and the services page.
+ * `home` is the home page version (taller image, subtitle without border).
+ */
+import ArrowIcon from './ArrowIcon.astro';
+import { serviceUrl, type Service } from '../../lib/strapi';
+
+interface Props {
+  service: Service;
+  variant?: 'home' | 'page';
+}
+
+const { service, variant = 'page' } = Astro.props;
+const home = variant === 'home';
+const url = serviceUrl(service);
+const stats = service.stats ?? [];
+---
+
+<div role="listitem" class="service-collection-item w-dyn-item">
+  <div class="service-single-card">
+    <div class="services-item-stat-block">
+      {
+        stats.map((stat, i) => (
+          <Fragment>
+            {i > 0 && <div class="service-line" />}
+            <div class="services-stat-item">
+              <div class="service-number-block">
+                <div class="service-point" />
+                <div class="services-stat-number">{stat.value}</div>
+              </div>
+              <div class="label-medium">{stat.label}</div>
+            </div>
+          </Fragment>
+        ))
+      }
+    </div>
+    <div class:list={['services-item-image-block', home && 'is-min-height']}>
+      <a aria-label="service-image-link" href={url} class:list={['service-image-link', home && 'is-auto', 'w-inline-block']}>
+        {service.image && <img src={service.image.url} loading="lazy" alt={service.image.alternativeText || service.name} class:list={['services-item-image', home && 'is-max-width']} />}
+      </a>
+      <div class="services-item-number">{service.serviceNumber}</div>
+    </div>
+    <div class="services-item-content-block">
+      <div class:list={['section-subtitle-block', home && 'is-border-none']}>
+        <div class="subtitle-dot"></div>
+        <div class="subtitle-text services-item-name">{service.name}</div>
+      </div>
+      <a aria-label="service-title-link" href={url} class="service-title-link w-inline-block">
+        <h3 class="service-title">{service.headline}</h3>
+      </a>
+      <p class="paragraph-main services-item-summary">{service.summary}</p>
+      <a href={url} data-wf--link-button--variant="base" class="link-button w-inline-block">
+        <div class="link-button-text">View service</div>
+        <div class="button-icon-block"><ArrowIcon /></div>
+      </a>
+    </div>
+  </div>
+</div>

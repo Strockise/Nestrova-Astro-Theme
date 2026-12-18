@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import UtilityHero from '../components/sections/changelog/UtilityHero.astro';
+import Changelog from '../components/sections/changelog/Changelog.astro';
+---
+
+<BaseLayout
+  page="changelog"
+  title="Changelog"
+  description="View the Nestrova Astro theme changelog to track updates, improvements, fixes, and new features added across each version."
+>
+  <main class="main-wrapper">
+    <UtilityHero />
+    <Changelog />
+  </main>
+</BaseLayout>

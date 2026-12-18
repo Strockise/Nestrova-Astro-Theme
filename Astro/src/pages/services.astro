@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/sections/services/Hero.astro';
+import Services from '../components/sections/services/Services.astro';
+import Testimonials from '../components/sections/shared/Testimonials.astro';
+import Faq from '../components/sections/services/Faq.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  page="services"
+  title="Services"
+  description="Six household services on one arrangement: recurring cleaning, maintenance rounds, repairs, heating and electrics, seasonal exterior work and full resets."
+>
+  <main class="main-wrapper">
+    <Hero />
+    <Services />
+    <Testimonials />
+    <Faq />
+    <Cta />
+  </main>
+</BaseLayout>

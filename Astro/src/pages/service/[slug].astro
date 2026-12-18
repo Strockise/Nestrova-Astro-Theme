@@ -1,0 +1,39 @@
+---
+/**
+ * Service page, one per published Strapi service: /service/[slug].
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Hero from '../../components/sections/service/Hero.astro';
+import ServiceBody from '../../components/sections/service/ServiceBody.astro';
+import Cta from '../../components/sections/shared/Cta.astro';
+import { getServices, type Service } from '../../lib/strapi';
+import { site } from '../../config/site';
+
+export async function getStaticPaths() {
+  const services = await getServices();
+  return services.map((service) => ({ params: { slug: service.slug }, props: { service } }));
+}
+
+interface Props {
+  service: Service;
+}
+
+const { service } = Astro.props;
+const image = service.image?.url;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: service.name,
+  description: service.summary ?? undefined,
+  image: image && Astro.site ? new URL(image, Astro.site).href : image,
+  provider: { '@type': 'HomeAndConstructionBusiness', name: site.name, telephone: site.phone },
+};
+---
+
+<BaseLayout title={service.name} description={service.summary ?? undefined} image={image} page="service" jsonLd={jsonLd}>
+  <main class="main-wrapper">
+    <Hero service={service} />
+    <ServiceBody service={service} />
+  </main>
+  <Cta />
+</BaseLayout>

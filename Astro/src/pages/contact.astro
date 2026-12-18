@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/sections/contact/Hero.astro';
+import Reach from '../components/sections/contact/Reach.astro';
+import Office from '../components/sections/contact/Office.astro';
+import Message from '../components/sections/contact/Message.astro';
+---
+
+<BaseLayout
+  page="contact"
+  title="Contact"
+  description="Start a conversation, not a quote. Contact Nestrova by phone, email, or form, and get a personal response within one working day."
+>
+  <main class="main-wrapper">
+    <Hero />
+    <Reach />
+    <Office />
+    <Message />
+  </main>
+</BaseLayout>

@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/sections/blog/Hero.astro';
+import Journal from '../components/sections/blog/Journal.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  page="blog"
+  title="Journal"
+  description="Notes from the houses we keep: maintenance, finishes, seasonal work, systems and standards, written by the specialists who found them."
+>
+  <main class="main-wrapper">
+    <Hero />
+    <Journal />
+  </main>
+  <Cta />
+</BaseLayout>

@@ -1,0 +1,9 @@
+{
+  "collectionName": "components_post_sections",
+  "info": { "displayName": "Section", "icon": "layer", "description": "A titled section of a journal post; titles build the \"In this piece\" contents." },
+  "options": {},
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "body": { "type": "blocks" }
+  }
+}

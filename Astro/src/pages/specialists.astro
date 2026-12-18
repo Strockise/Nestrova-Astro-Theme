@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/sections/specialists/Hero.astro';
+import Team from '../components/sections/specialists/Team.astro';
+import Join from '../components/sections/specialists/Join.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  page="specialists"
+  title="Specialists"
+  description="Thirty-eight employed, DBS-checked specialists. Meet the named leads who keep the same houses year after year, and see the roles open at Nestrova."
+>
+  <main class="main-wrapper">
+    <Hero />
+    <Team />
+    <Join />
+  </main>
+  <Cta />
+</BaseLayout>

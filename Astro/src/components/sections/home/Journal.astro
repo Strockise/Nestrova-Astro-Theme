@@ -1,0 +1,53 @@
+---
+/** Home page journal: the three newest posts (Strapi). */
+import PostCard from '../../cms/PostCard.astro';
+import EmptyList from '../../cms/EmptyList.astro';
+import { getPosts } from '../../../lib/strapi';
+
+const posts = (await getPosts()).slice(0, 3);
+---
+
+<section id="journal" class="section_blog">
+      <div class="container-main">
+        <div class="section-gap">
+          <div class="blog-wrapper">
+            <div class="section-heading-block is-flex-mobile">
+              <div class="section-heading-left-block max-width-40-rem">
+                <div page-scroll-1="" class="section-subtitle-block">
+                  <div class="subtitle-dot"></div>
+                  <div class="subtitle-text">(06) Journal</div>
+                </div>
+                <h2 heading-style-2="" class="heading-style-2">Notes from the houses we keep.</h2>
+              </div>
+              <div class="section-heading-right-block">
+                <p page-scroll-2="" class="paragraph-main section-summary-block">What our rounds turn up, written by the specialists who found it. Published monthly, with no marketing in it.</p>
+                <div page-scroll-3="" class="section-button-block">
+                  <a href="/blog" data-wf--primary-button--variant="base" data-wf-component-id="c53d730e-171f-50a6-6a75-81ac69254d89" data-wf-variant-state="base" class="primary-button w-inline-block">
+                    <div class="button-text-block">
+                      <div class="button-text is-01">All articles</div>
+                      <div class="button-text is-02">All articles</div>
+                    </div>
+                    <div class="button-icon-block"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12" height="12" width="12" class="button-icon button-icon">
+                        <path stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4" stroke="currentColor" d="M1 11L11 1M11 1H3M11 1V9"></path>
+                      </svg></div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="blog-collection-block">
+              <div class="w-dyn-list">
+                {
+                  posts.length ? (
+                    <div list-scroll="" role="list" class="blog-collection-list w-dyn-items">
+                      {posts.map((item) => <PostCard post={item} variant="home" />)}
+                    </div>
+                  ) : (
+                    <EmptyList />
+                  )
+                }
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

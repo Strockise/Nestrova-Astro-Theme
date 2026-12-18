@@ -1,0 +1,995 @@
+[
+  {
+    "documentId": "wtgbjhnk119saz4cpvpnvvsc",
+    "name": "Recurring cleaning",
+    "slug": "recurring-cleaning",
+    "serviceNumber": "01",
+    "headline": "The same two people, every visit.",
+    "summary": "Weekly or fortnightly rounds worked to a checklist you set once. The pair who learn your house are the pair who keep it.",
+    "priceFrom": "From £96 a visit",
+    "whatIsIncluded": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Kitchen — worktops, hob, extractor, sink, fronts, floor (14 points)"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bathrooms — limescale, grout, glass, WC, floors (11 points)"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Living and bedrooms — dusted top-down, upholstery, beds, glass (9 points)"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Floors and glass — hard floors washed, carpets edge to edge, internal glass (7 points)"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "On the round — bulbs, filters, a written note, small fixes, photographs (6 points)"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "includedItems": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Appliance fronts polished"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bin washed and relined"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fronts and handles wiped through"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Hob, extractor and splashback"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Oven interiors, fridge interiors and cupboard insides are on a rolling six-week cycle rather than every visit — you tell us if you would rather they were not."
+          }
+        ]
+      }
+    ],
+    "sortOrder": 1,
+    "image": {
+      "url": "/cms/service_image_6_c3109d79b9.webp",
+      "alternativeText": "Recurring cleaning",
+      "caption": null,
+      "width": 963,
+      "height": 820
+    },
+    "stats": [
+      {
+        "value": "2",
+        "label": "Specialists per visit"
+      },
+      {
+        "value": "48h",
+        "label": "Reschedule notice"
+      },
+      {
+        "value": "100%",
+        "label": "Same-pair guarantee"
+      }
+    ],
+    "checklist": [
+      {
+        "name": "Kitchen",
+        "points": 7
+      },
+      {
+        "name": "Bathrooms",
+        "points": 11
+      },
+      {
+        "name": "Living & bedrooms",
+        "points": 9
+      },
+      {
+        "name": "Floors & glass",
+        "points": 14
+      },
+      {
+        "name": "On the round",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "documentId": "bbtx6m3r1koxtgqzo82eylee",
+    "name": "Full resets",
+    "slug": "full-resets",
+    "serviceNumber": "01",
+    "headline": "One day, the whole house, top to bottom.",
+    "summary": "A team of three to five specialists resets the entire house in a day — before a move, after works, or once a year to reset the baseline the rounds keep to.",
+    "priceFrom": "From £420 a reset",
+    "whatIsIncluded": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Every room, ceiling line to skirting"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Oven, fridge and cupboard interiors"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Windows inside and out"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Carpets and upholstery deep-cleaned"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Before and after photographs"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "includedItems": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Hob, extractor and splashback"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fronts and handles wiped through"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bin washed and relined"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Appliance fronts polished"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Oven interiors, fridge interiors and cupboard insides are on a rolling six-week cycle rather than every visit — you tell us if you would rather they were not."
+          }
+        ]
+      }
+    ],
+    "sortOrder": 2,
+    "image": {
+      "url": "/cms/service_image_1_7e5c536237.webp",
+      "alternativeText": "Full resets",
+      "caption": null,
+      "width": 963,
+      "height": 820
+    },
+    "stats": [
+      {
+        "value": "3–5",
+        "label": "Specialists on site"
+      },
+      {
+        "value": "1 day",
+        "label": "Typical reset"
+      },
+      {
+        "value": "£420",
+        "label": "From, per reset"
+      }
+    ],
+    "checklist": [
+      {
+        "name": "Kitchen",
+        "points": 14
+      },
+      {
+        "name": "Bathrooms",
+        "points": 11
+      },
+      {
+        "name": "Living & bedrooms",
+        "points": 9
+      },
+      {
+        "name": "Floors & glass",
+        "points": 7
+      },
+      {
+        "name": "On the round",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "documentId": "v6gmkgpwxi3jt75ftvpox283",
+    "name": "Maintenance rounds",
+    "slug": "maintenance-rounds",
+    "serviceNumber": "02",
+    "headline": "Small failures, caught while they are still small.",
+    "summary": "A scheduled sweep of hinges, seals, filters, grout and fittings — photographed and filed after every round.",
+    "priceFrom": "From £180 a round",
+    "whatIsIncluded": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Doors, windows, hinges and seals"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Extractor, boiler and HVAC filters"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Grout, sealant and silicone lines"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Stopcocks, valves and visible pipework"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Smoke, heat and CO alarms tested"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "A written report with photographs"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "includedItems": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Appliance fronts polished"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bin washed and relined"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fronts and handles wiped through"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Hob, extractor and splashback"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Oven interiors, fridge interiors and cupboard insides are on a rolling six-week cycle rather than every visit — you tell us if you would rather they were not."
+          }
+        ]
+      }
+    ],
+    "sortOrder": 3,
+    "image": {
+      "url": "/cms/service_image_5_2a6c11ee19.webp",
+      "alternativeText": "Maintenance rounds",
+      "caption": null,
+      "width": 963,
+      "height": 820
+    },
+    "stats": [
+      {
+        "value": "120",
+        "label": "Checkpoints per round"
+      },
+      {
+        "value": "4×",
+        "label": "Rounds a year"
+      },
+      {
+        "value": "94%",
+        "label": "Faults caught early"
+      }
+    ],
+    "checklist": [
+      {
+        "name": "Kitchen",
+        "points": 9
+      },
+      {
+        "name": "Bathrooms",
+        "points": 11
+      },
+      {
+        "name": "Living & bedrooms",
+        "points": 9
+      },
+      {
+        "name": "Floors & glass",
+        "points": 14
+      },
+      {
+        "name": "On the round",
+        "points": 7
+      }
+    ]
+  },
+  {
+    "documentId": "wjz2cse3jjvxvtqaht2ktxpp",
+    "name": "Repairs and fixes",
+    "slug": "repairs-and-fixes",
+    "serviceNumber": "03",
+    "headline": "Priced before we start. Never after.",
+    "summary": "Same-week attendance for the things that break, quoted as a fixed figure rather than an hourly guess that grows.",
+    "priceFrom": "Fixed quote per job",
+    "whatIsIncluded": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Attendance within forty-eight hours"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Written fixed quote before work begins"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Floors and furniture protected"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Waste removed and the room reset"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Twelve-month workmanship warranty"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "includedItems": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Appliance fronts polished"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bin washed and relined"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fronts and handles wiped through"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Hob, extractor and splashback"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Oven interiors, fridge interiors and cupboard insides are on a rolling six-week cycle rather than every visit — you tell us if you would rather they were not."
+          }
+        ]
+      }
+    ],
+    "sortOrder": 4,
+    "image": {
+      "url": "/cms/service_image_4_151333968a.webp",
+      "alternativeText": "Repairs and fixes",
+      "caption": null,
+      "width": 963,
+      "height": 820
+    },
+    "stats": [
+      {
+        "value": "48h",
+        "label": "Attendance window"
+      },
+      {
+        "value": "£0",
+        "label": "Call-out charge"
+      },
+      {
+        "value": "12mo",
+        "label": "Workmanship warranty"
+      }
+    ],
+    "checklist": [
+      {
+        "name": "Kitchen",
+        "points": 9
+      },
+      {
+        "name": "Bathrooms",
+        "points": 7
+      },
+      {
+        "name": "Living & bedrooms",
+        "points": 11
+      },
+      {
+        "name": "Floors & glass",
+        "points": 6
+      },
+      {
+        "name": "On the round",
+        "points": 14
+      }
+    ]
+  },
+  {
+    "documentId": "lvinis75pf5svmyvnvv018pm",
+    "name": "Seasonal and exterior",
+    "slug": "seasonal-and-exterior",
+    "serviceNumber": "04",
+    "headline": "Timed to the season, not the emergency.",
+    "summary": "Gutters, glass, decking, drainage and planting handled in March and October, before the weather makes them urgent.",
+    "priceFrom": "From £240 a round",
+    "whatIsIncluded": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Gutters and downpipes cleared"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "External glass cleaned"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Decking and paving washed"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Drainage gullies checked"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fences, gates and outdoor taps"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Seasonal planting and beds"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "includedItems": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Appliance fronts polished"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bin washed and relined"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fronts and handles wiped through"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Hob, extractor and splashback"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Oven interiors, fridge interiors and cupboard insides are on a rolling six-week cycle rather than every visit — you tell us if you would rather they were not."
+          }
+        ]
+      }
+    ],
+    "sortOrder": 5,
+    "image": {
+      "url": "/cms/service_image_3_9cd3c59220.webp",
+      "alternativeText": "Seasonal and exterior",
+      "caption": null,
+      "width": 963,
+      "height": 820
+    },
+    "stats": [
+      {
+        "value": "2×",
+        "label": "Seasonal rounds"
+      },
+      {
+        "value": "8",
+        "label": "Exterior checkpoints"
+      },
+      {
+        "value": "72h",
+        "label": "Storm response"
+      }
+    ],
+    "checklist": [
+      {
+        "name": "Kitchen",
+        "points": 7
+      },
+      {
+        "name": "Bathrooms",
+        "points": 11
+      },
+      {
+        "name": "Living & bedrooms",
+        "points": 14
+      },
+      {
+        "name": "Floors & glass",
+        "points": 9
+      },
+      {
+        "name": "On the round",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "documentId": "geojvn0zr0g0gosb8vuy4hjp",
+    "name": "Heating, water and electrics",
+    "slug": "heating-water-and-electrics",
+    "serviceNumber": "05",
+    "headline": "Registered engineers, on our own payroll.",
+    "summary": "Boiler services, radiator balancing, leaks, sockets and lighting — carried out by registered engineers and qualified electricians who work the same rounds as the cleaners.",
+    "priceFrom": "From £120 a visit",
+    "whatIsIncluded": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Annual boiler service and safety check"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Radiator balancing and bleeding"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Leak tracing and repair"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Sockets, switches and lighting"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Electrical safety testing"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Certificates filed to the house record"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "includedItems": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Appliance fronts polished"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bin washed and relined"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fronts and handles wiped through"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Hob, extractor and splashback"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Oven interiors, fridge interiors and cupboard insides are on a rolling six-week cycle rather than every visit — you tell us if you would rather they were not."
+          }
+        ]
+      }
+    ],
+    "sortOrder": 6,
+    "image": {
+      "url": "/cms/service_image_2_46cc74dda1.webp",
+      "alternativeText": "Heating, water and electrics",
+      "caption": null,
+      "width": 963,
+      "height": 820
+    },
+    "stats": [
+      {
+        "value": "24h",
+        "label": "Emergency line"
+      },
+      {
+        "value": "£0",
+        "label": "Call-out charge"
+      },
+      {
+        "value": "£120",
+        "label": "From, per visit"
+      }
+    ],
+    "checklist": [
+      {
+        "name": "Kitchen",
+        "points": 9
+      },
+      {
+        "name": "Bathrooms",
+        "points": 14
+      },
+      {
+        "name": "Living & bedrooms",
+        "points": 11
+      },
+      {
+        "name": "Floors & glass",
+        "points": 7
+      },
+      {
+        "name": "On the round",
+        "points": 6
+      }
+    ]
+  }
+]

@@ -1,0 +1,66 @@
+---
+/**
+ * Journal card (Strapi "Post"): home page journal list (`home`) and the blog page grid and slider.
+ */
+import ArrowIcon from './ArrowIcon.astro';
+import { formatDate, postUrl, type Post } from '../../lib/strapi';
+
+interface Props {
+  post: Post;
+  variant?: 'home' | 'list';
+}
+
+const { post, variant = 'list' } = Astro.props;
+const home = variant === 'home';
+const url = postUrl(post);
+const scroll = home ? {} : { 'page-scroll-3': '' };
+---
+
+<div {...scroll} role="listitem" class="w-dyn-item">
+  <div class="blog-card-block">
+    <a aria-label="blog-card-image-link" href={url} class="blog-card-image-link w-inline-block">
+      {post.coverImage && <img src={post.coverImage.url} loading="lazy" alt={post.coverImage.alternativeText || post.title} class="blog-card-image" />}
+    </a>
+    {
+      home ? (
+        <div class="blog-card-content">
+          <div class="blog-card-meta-block">
+            <div class="label-medium blog-card-date">{formatDate(post.publishedOn)}</div>
+            <div class="blog-card-meta-dot" />
+            <div class="label-medium blog-card-category">{post.category}</div>
+            <div class="blog-card-meta-dot" />
+            <div class="label-medium blog-card-read">{post.readTime}</div>
+          </div>
+          <a aria-label="blog-card-title-link" href={url} class="blog-card-title-link is-gap w-inline-block">
+            <h3 class="blog-title">{post.title}</h3>
+          </a>
+          <a href={url} data-wf--link-button--variant="v2" class="link-button w-variant-f5f7afff-fb3e-eddb-21b8-7afa63a9be6d w-inline-block">
+            <div class="link-button-text">Read more</div>
+            <div class="button-icon-block">
+              <ArrowIcon />
+            </div>
+          </a>
+        </div>
+      ) : (
+        <Fragment>
+          <div class="blog-card-meta-block">
+            <div class="label-medium blog-card-date">{formatDate(post.publishedOn)}</div>
+            <div class="blog-card-meta-dot" />
+            <div class="label-medium blog-card-category">{post.category}</div>
+            <div class="blog-card-meta-dot" />
+            <div class="label-medium blog-card-read">{post.readTime}</div>
+          </div>
+          <a aria-label="blog-card-title-link" href={url} class="blog-card-title-link w-inline-block">
+            <h3 class="blog-title">{post.title}</h3>
+          </a>
+          <a href={url} data-wf--link-button--variant="v2" class="link-button w-variant-f5f7afff-fb3e-eddb-21b8-7afa63a9be6d w-inline-block">
+            <div class="link-button-text">Read more</div>
+            <div class="button-icon-block">
+              <ArrowIcon />
+            </div>
+          </a>
+        </Fragment>
+      )
+    }
+  </div>
+</div>

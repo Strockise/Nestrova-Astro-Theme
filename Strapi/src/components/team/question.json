@@ -1,0 +1,9 @@
+{
+  "collectionName": "components_team_questions",
+  "info": { "displayName": "Question", "icon": "message", "description": "A question and answer on a specialist page." },
+  "options": {},
+  "attributes": {
+    "question": { "type": "string", "required": true },
+    "answer": { "type": "blocks" }
+  }
+}

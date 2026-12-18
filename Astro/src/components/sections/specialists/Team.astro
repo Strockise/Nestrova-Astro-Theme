@@ -1,0 +1,72 @@
+---
+/** Specialists page: every published team member (Strapi), as a grid and as a mobile slider. */
+import MemberCard from '../../cms/MemberCard.astro';
+import EmptyList from '../../cms/EmptyList.astro';
+import { getTeamMembers } from '../../../lib/strapi';
+
+const members = await getTeamMembers();
+---
+
+<section id="team" class="section_team">
+      <div class="container-main">
+        <div class="section-gap">
+          <div class="team-wrapper">
+            <div class="section-heading-block is-flex-mobile">
+              <div class="section-heading-left-block max-width-41-rem">
+                <div page-scroll-1="" class="section-subtitle-block">
+                  <div class="subtitle-dot"></div>
+                  <div class="subtitle-text">(02) The team</div>
+                </div>
+                <h2 heading-style-2="" class="heading-style-2">The people who will be in your house.</h2>
+              </div>
+              <div class="section-heading-right-block">
+                <p page-scroll-3="" class="paragraph-main section-summary-block">Seven of the thirty-eight. Each household keeps a named lead and a fixed pair — the same specialists, visit after visit.</p>
+              </div>
+            </div>
+            <div class="team-collection-block is-desktop">
+              <div class="w-dyn-list">
+                {
+                  members.length ? (
+                    <div role="list" class="team-collection-list w-dyn-items">
+                      {members.map((item) => <MemberCard member={item} />)}
+                    </div>
+                  ) : (
+                    <EmptyList />
+                  )
+                }
+              </div>
+            </div>
+            <div class="team-collection-block is-mobile">
+              <div data-delay="4000" data-animation="slide" class="slider-block w-slider" data-autoplay="false" data-easing="ease" data-hide-arrows="false" data-disable-swipe="false" data-autoplay-limit="0" data-nav-spacing="3" data-duration="500" data-infinite="true">
+                <div class="slider-mask w-slider-mask">
+                  {
+                    members.map((item) => (
+                      <div class="slider w-slide">
+                        <div class="w-dyn-list">
+                          <div role="list" class="team-collection-list w-dyn-items">
+                            <MemberCard member={item} variant="slide" />
+                          </div>
+                        </div>
+                      </div>
+                    ))
+                  }
+                </div>
+                <div class="alider-arrow is-left w-slider-arrow-left">
+                  <div class="alider-arrow-icon is-left w-embed"><svg width="7" height="12" viewbox="0 0 7 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M0.424316 0.424316L5.92432 5.92432L0.424316 11.4243" stroke="currentColor" stroke-width="1.2"></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="alider-arrow is-right w-slider-arrow-right">
+                  <div class="alider-arrow-icon w-embed"><svg width="7" height="12" viewbox="0 0 7 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M0.424316 0.424316L5.92432 5.92432L0.424316 11.4243" stroke="currentColor" stroke-width="1.2"></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="slide-nav w-slider-nav w-round w-num"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

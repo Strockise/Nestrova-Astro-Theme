@@ -1,0 +1,9 @@
+{
+  "collectionName": "components_service_checklist_areas",
+  "info": { "displayName": "Checklist area", "icon": "bulletList", "description": "A part of the house the round covers and how many points are checked there." },
+  "options": {},
+  "attributes": {
+    "name": { "type": "string", "required": true },
+    "points": { "type": "integer", "required": true, "default": 0 }
+  }
+}

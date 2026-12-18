@@ -1,0 +1,72 @@
+---
+/** Blog page: every published post (Strapi), newest first, as a grid and as a mobile slider. */
+import PostCard from '../../cms/PostCard.astro';
+import EmptyList from '../../cms/EmptyList.astro';
+import { getPosts } from '../../../lib/strapi';
+
+const posts = await getPosts();
+---
+
+<section id="journal" class="section_blog">
+      <div class="container-main">
+        <div class="section-gap">
+          <div class="blog-wrapper">
+            <div class="section-heading-block is-flex-mobile">
+              <div class="section-heading-left-block max-width-40-rem">
+                <div page-scroll-1="" class="section-subtitle-block">
+                  <div class="subtitle-dot"></div>
+                  <div class="subtitle-text">(02) All notes</div>
+                </div>
+                <h2 heading-style-2="" class="heading-style-2">Nine things a round turned up this year.</h2>
+              </div>
+              <div class="section-heading-right-block">
+                <p page-scroll-3="" class="paragraph-main section-summary-block">Maintenance, finishes, seasonal work, systems and standards — the six things a London house teaches you if you look after enough of them.</p>
+              </div>
+            </div>
+            <div class="blog-collection-block is-desktop">
+              <div class="w-dyn-list">
+                {
+                  posts.length ? (
+                    <div role="list" class="blog-collection-list w-dyn-items">
+                      {posts.map((item) => <PostCard post={item} />)}
+                    </div>
+                  ) : (
+                    <EmptyList />
+                  )
+                }
+              </div>
+            </div>
+            <div class="blog-collection-block is-mobile">
+              <div data-delay="4000" data-animation="slide" class="slider-block w-slider" data-autoplay="false" data-easing="ease" data-hide-arrows="false" data-disable-swipe="false" data-autoplay-limit="0" data-nav-spacing="3" data-duration="500" data-infinite="true">
+                <div class="slider-mask w-slider-mask">
+                  {
+                    posts.map((item) => (
+                      <div class="slider w-slide">
+                        <div class="w-dyn-list">
+                          <div role="list" class="blog-collection-list w-dyn-items">
+                            <PostCard post={item} />
+                          </div>
+                        </div>
+                      </div>
+                    ))
+                  }
+                </div>
+                <div class="alider-arrow is-left w-slider-arrow-left">
+                  <div class="alider-arrow-icon is-left w-embed"><svg width="7" height="12" viewbox="0 0 7 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M0.424316 0.424316L5.92432 5.92432L0.424316 11.4243" stroke="currentColor" stroke-width="1.2"></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="alider-arrow is-right w-slider-arrow-right">
+                  <div class="alider-arrow-icon w-embed"><svg width="7" height="12" viewbox="0 0 7 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M0.424316 0.424316L5.92432 5.92432L0.424316 11.4243" stroke="currentColor" stroke-width="1.2"></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="slide-nav w-slider-nav w-round w-num"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

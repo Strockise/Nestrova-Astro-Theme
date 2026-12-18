@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/sections/home/Hero.astro';
+import About from '../components/sections/home/About.astro';
+import Services from '../components/sections/home/Services.astro';
+import Process from '../components/sections/home/Process.astro';
+import Testimonials from '../components/sections/shared/Testimonials.astro';
+import Team from '../components/sections/home/Team.astro';
+import Journal from '../components/sections/home/Journal.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+import { site } from '../config/site';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'HomeAndConstructionBusiness',
+  name: site.name,
+  description: site.description,
+  telephone: site.phone,
+  email: site.email,
+  url: Astro.site?.href,
+};
+---
+
+<BaseLayout page="home" jsonLd={jsonLd}>
+  <main class="main-wrapper">
+    <Hero />
+    <About />
+    <Services />
+    <Process />
+    <Testimonials />
+    <Team />
+    <Journal />
+    <Cta />
+  </main>
+</BaseLayout>

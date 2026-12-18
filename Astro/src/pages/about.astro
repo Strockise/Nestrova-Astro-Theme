@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/sections/about/Hero.astro';
+import Ethos from '../components/sections/about/Ethos.astro';
+import Story from '../components/sections/about/Story.astro';
+import Record from '../components/sections/about/Record.astro';
+import Principles from '../components/sections/about/Principles.astro';
+import Testimonials from '../components/sections/shared/Testimonials.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+---
+
+<BaseLayout
+  page="about"
+  title="About"
+  description="Twelve years, one idea: employed specialists, standing rounds and a written record of every house. Meet the company Nestrova wanted to hire and could not find."
+>
+  <main class="main-wrapper">
+    <Hero />
+    <Ethos />
+    <Story />
+    <Record />
+    <Principles />
+    <Testimonials />
+  </main>
+  <Cta />
+</BaseLayout>

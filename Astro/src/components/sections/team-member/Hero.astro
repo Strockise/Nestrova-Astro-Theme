@@ -1,0 +1,69 @@
+---
+/** Specialist hero: number and speciality, headline, intro and joined / homes tags. */
+import type { TeamMember } from '../../../lib/strapi';
+
+interface Props {
+  member: TeamMember;
+}
+
+const { member } = Astro.props;
+const year = member.joined?.match(/\d{4}/)?.[0];
+const headline = member.headline || `${member.name}, ${member.role.toLowerCase()}${year ? `, since ${year}` : ''}.`;
+---
+
+<section class="section_inner-hero">
+      <div class="container-main">
+        <div class="inner-hero-wrapper is-flex-mobile">
+          <div class="inner-hero-heading-block is-gap-28">
+            <div class="inner-hero-left-block">
+              <div page-load-1="" class="section-subtitle-block is-dark">
+                <div class="subtitle-dot is-soft"></div>
+                <div class="subtitle-text text-color-white-200">(01) Specialist {member.memberNumber} · {member.specialityTag || member.role}</div>
+              </div>
+              <h1 heading-style-1="" class="heading-style-1 text-color-white max-width">{headline}</h1>
+            </div>
+            <div class="inner-hero-right-block">
+              <p page-load-3="" class="paragraph-large text-color-white-600">{member.intro || member.quote}</p>
+              <div page-load-4="" class="section-button-block">
+                <a href="/contact" class="light-button w-inline-block">
+                  <div class="button-text">Book a walkthrough</div>
+                  <div class="button-icon-block"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12" height="12" width="12" class="button-icon button-icon">
+                      <path stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4" stroke="currentColor" d="M1 11L11 1M11 1H3M11 1V9"></path>
+                    </svg></div>
+                </a>
+                <a href="/services" class="border-button w-inline-block">
+                  <div class="button-text">See the six</div>
+                  <div class="button-icon-block"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12" height="12" width="12" class="button-icon button-icon">
+                      <path stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4" stroke="currentColor" d="M1 11L11 1M11 1H3M11 1V9"></path>
+                    </svg></div>
+                </a>
+              </div>
+              <div page-load-4="" class="spacialist-tag">
+                <div class="blog-tag">
+                  <div class="tag-point"></div>
+                  <div class="text-small">{member.joined}</div>
+                </div>
+                <div class="blog-tag">
+                  <div class="tag-point"></div>
+                  <div class="text-small">{member.homesCaredFor}</div>
+                </div>
+                <div class="blog-tag">
+                  <div class="tag-point"></div>
+                  <div class="text-small">Enhanced DBS</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div page-load-3="" class="inner-hero-image-block width-full"><img src="/images/Container.webp" loading="lazy" sizes="(max-width: 1101px) 100vw, 1101px" srcset="/images/Container-p-500.webp 500w, /images/Container-p-800.webp 800w, /images/Container-p-1080.webp 1080w, /images/Container.webp 1101w" alt="A Nestrova specialist working through a living room on a scheduled round" class="inner-hero-image">
+            <div class="hero-tag-block is-right">
+              <div class="subtitle-dot is-soft"></div>
+              <div class="subtitle-text text-color-white-200">Round in progress · Islington</div>
+            </div>
+            <div class="hero-tag-block-bottom">
+              <div class="subtitle-dot is-soft"></div>
+              <div class="text-small text-color-white-70">Tuesday, 08:40 · visit two of four</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

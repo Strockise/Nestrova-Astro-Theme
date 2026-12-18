@@ -1,0 +1,47 @@
+---
+/**
+ * Journal post page, one per published Strapi post: /post/[slug].
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Hero from '../../components/sections/post/Hero.astro';
+import PostBody from '../../components/sections/post/PostBody.astro';
+import Cta from '../../components/sections/shared/Cta.astro';
+import { getPosts, type Post } from '../../lib/strapi';
+import { site } from '../../config/site';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  // "Entry n of total": position in the journal, oldest first.
+  return posts.map((post, i) => ({
+    params: { slug: post.slug },
+    props: { post, entry: posts.length - i, total: posts.length },
+  }));
+}
+
+interface Props {
+  post: Post;
+  entry: number;
+  total: number;
+}
+
+const { post, entry, total } = Astro.props;
+const image = post.coverImage?.url;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: post.title,
+  description: post.excerpt ?? undefined,
+  datePublished: post.publishedOn,
+  image: image && Astro.site ? new URL(image, Astro.site).href : image,
+  author: post.author ? { '@type': 'Person', name: post.author.name } : undefined,
+  publisher: { '@type': 'Organization', name: site.name },
+};
+---
+
+<BaseLayout title={post.title} description={post.excerpt ?? undefined} image={image} page="post" ogType="article" jsonLd={jsonLd}>
+  <main class="main-wrapper">
+    <Hero post={post} />
+    <PostBody post={post} entry={entry} total={total} />
+  </main>
+  <Cta />
+</BaseLayout>

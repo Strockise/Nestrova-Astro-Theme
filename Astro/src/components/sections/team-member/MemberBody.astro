@@ -1,0 +1,63 @@
+---
+/** Specialist body: portrait and facts, biography and questions (Strapi rich text). */
+import { renderBlocks } from '../../../lib/blocks';
+import { pad, type TeamMember } from '../../../lib/strapi';
+
+interface Props {
+  member: TeamMember;
+}
+
+const { member } = Astro.props;
+---
+
+<section class="section_team-details">
+      <div class="container-main">
+        <div class="section-gap">
+          <div class="team-details-wrapper">
+            <div class="team-details-left">
+              <div page-scroll-1="" class="team-details-image-block">{member.portrait && <img src={member.portrait.url} loading="lazy" alt={member.portrait.alternativeText || member.name} class="team-details-image" />}
+                <div class="section-subtitle-block is-absoute">
+                  <div class="subtitle-dot team-tag-point"></div>
+                  <div class="subtitle-text team-details-tag">{member.specialityTag}</div>
+                </div>
+              </div>
+              <div list-scroll="" class="team-details-facts-block">
+                <div class="office-hours-row">
+                  <div class="label-medium">On rounds since</div>
+                  <div class="paragraph-small text-color-black team-details-joined">{member.joined}</div>
+                </div>
+                <div class="office-hours-row">
+                  <div class="label-medium">Homes kept</div>
+                  <div class="paragraph-small text-color-black team-details-homes">{member.homesCaredFor}</div>
+                </div>
+                <div class="office-hours-row">
+                  <div class="label-medium">Patch</div>
+                  <div class="paragraph-small text-color-black team-details-area">{member.area}</div>
+                </div>
+                <div class="office-hours-row">
+                  <div class="label-medium">Direct line</div>
+                  {member.email && <a aria-label="paragraph-small" href={`mailto:${member.email}`} class="paragraph-small link-text team-details-email">{member.email}</a>}
+                </div>
+              </div>
+            </div>
+            <div class="team-details-right">
+              <div page-scroll-2="" class="team-details-block">
+                <div class="team-details w-richtext" set:html={renderBlocks(member.biography)} />
+              </div>
+              <div list-scrol3="" class="team-details-block">
+                {
+                  (member.questions ?? []).map((q, i) => (
+                    <div class="team-details-list-block">
+                      <div class="team-list w-richtext">
+                        <h3>{pad(i + 1)} {q.question}</h3>
+                        <Fragment set:html={renderBlocks(q.answer)} />
+                      </div>
+                    </div>
+                  ))
+                }
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

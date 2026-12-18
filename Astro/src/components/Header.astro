@@ -1,0 +1,125 @@
+---
+/**
+ * Site header and navigation (mobile menu, "Pages" dropdown). `dark` is the header variant used on specialist pages.
+ */
+import { isCurrent as matches } from '../config/site';
+
+interface Props {
+  /** Header variant of the specialist page. */
+  dark?: boolean;
+}
+
+const { dark = false } = Astro.props;
+const path = Astro.url.pathname;
+const isCurrent = (href: string) => matches(path, href);
+const cx = (cls: string, href: string) => (isCurrent(href) ? `${cls} w--current` : cls);
+---
+
+<header data-wf--section-header--variant={dark ? 'v2' : 'base'} data-wf-component-id="7df1fc65-8fa2-161c-66d4-29b885490ba6" data-wf-variant-state={dark ? '44ba0451-6b51-ef48-a1c8-e3897fce3d9f' : 'base'} class:list={['section_header', dark && 'w-variant-44ba0451-6b51-ef48-a1c8-e3897fce3d9f']}>
+    <div data-animation="over-right" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class="navbar w-nav">
+      <div class="nav-inner-block">
+        <div class="container-main w-container">
+          <div class="nav-content-block">
+            <a href="/" aria-current={isCurrent("/") ? 'page' : undefined} class={cx("brand-logo-block w-nav-brand", "/")}><img loading="lazy" src="/images/Nestrova-Nav-Logo.svg" alt="Nestrova logo" class="brand-logo v1"></a>
+            <nav role="navigation" class="nav-menu-content w-nav-menu">
+              <div class="nav-link-block">
+                <div class="nav-menu-top">
+                  <a href="/" aria-current={isCurrent("/") ? 'page' : undefined} class={cx("brand-logo-block w-nav-brand", "/")}><img loading="lazy" src="/images/Nestrova-Nav-Logo.svg" alt="Nestrova logo" class="brand-logo v1"><img loading="lazy" src="/images/Nav-Logo-v2.svg" alt="Nestrova logo" class="brand-logo v2"></a>
+                  <div class="menu-button-block">
+                    <div class="menu-close-button w-nav-button">
+                      <div class="menu-button-icon w-icon-nav-menu"></div>
+                    </div>
+                  </div>
+                </div>
+                <a href="/about" aria-current={isCurrent("/about") ? 'page' : undefined} class={cx("nav-link-item w-nav-link", "/about")}>About</a>
+                <a href="/services" aria-current={isCurrent("/services") ? 'page' : undefined} class={cx("nav-link-item w-nav-link", "/services")}>Services</a>
+                <a href="/specialists" aria-current={isCurrent("/specialists") ? 'page' : undefined} class={cx("nav-link-item w-nav-link", "/specialists")}>Specialists</a>
+                <a href="/blog" aria-current={isCurrent("/blog") ? 'page' : undefined} class={cx("nav-link-item w-nav-link", "/blog")}>Blog</a>
+                <div data-hover="true" data-delay="400" class="nav-dropdown w-dropdown">
+                  <div class="dropdown-item w-dropdown-toggle">
+                    <div>Pages</div>
+                    <div class="nav-icon w-embed"><svg width="16" height="16" viewbox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8.00025 12.3744C7.52715 12.3744 7.08126 12.1899 6.74537 11.8552L0.917426 6.02723C0.686518 5.79632 0.686517 5.42194 0.917426 5.19103C1.14834 4.96012 1.52271 4.96012 1.75362 5.19103L7.58156 11.019C7.69421 11.1265 7.84394 11.1865 7.99966 11.1865C8.15538 11.1865 8.30511 11.1265 8.41776 11.019L14.2457 5.19103C14.4766 4.96012 14.851 4.96012 15.0819 5.19103C15.3128 5.42194 15.3128 5.79632 15.0819 6.02723L9.25395 11.8552C9.08952 12.0204 8.89394 12.1514 8.67853 12.2405C8.46313 12.3296 8.23218 12.3751 7.99907 12.3744H8.00025Z" fill="currentColor"></path>
+                      </svg>
+                    </div>
+                  </div>
+                  <nav class="navigation w-dropdown-list">
+                    <div class="navigation-wrap">
+                      <div class="navigation-block">
+                        <div class="dropdown-link-block">
+                          <a href="/" aria-current={isCurrent("/") ? 'page' : undefined} class={cx("dropdown-nav-link w-dropdown-link", "/")}>Home</a>
+                          <a href="/about" aria-current={isCurrent("/about") ? 'page' : undefined} class={cx("dropdown-nav-link w-dropdown-link", "/about")}>About</a>
+                          <a href="/services" aria-current={isCurrent("/services") ? 'page' : undefined} class={cx("dropdown-nav-link w-dropdown-link", "/services")}>Service</a>
+                          <a href="/blog" aria-current={isCurrent("/blog") ? 'page' : undefined} class={cx("dropdown-nav-link w-dropdown-link", "/blog")}>Blog</a>
+                          <a href="/contact" aria-current={isCurrent("/contact") ? 'page' : undefined} class={cx("dropdown-nav-link w-dropdown-link", "/contact")}>Contact</a>
+                        </div>
+                        <div class="dropdown-link-block">
+                          <a href="/specialists" aria-current={isCurrent("/specialists") ? 'page' : undefined} class={cx("dropdown-nav-link w-dropdown-link", "/specialists")}>Spacialists</a>
+                          <a href="/service/recurring-cleaning" class="dropdown-nav-link w-dropdown-link">Service Details</a>
+                          <a href="/post/what-a-maintenance-round-actually-catches" class="dropdown-nav-link w-dropdown-link">Blog Details</a>
+                          <a href="/team-member/reuben-okonjo" class="dropdown-nav-link w-dropdown-link">Specialists Details</a>
+                        </div>
+                        <div class="dropdown-link-block">
+                          <a href="/style-guide" aria-current={isCurrent("/style-guide") ? 'page' : undefined} class={cx("dropdown-nav-link w-dropdown-link", "/style-guide")}>Style Guide</a>
+                          <a href="/licenses" aria-current={isCurrent("/licenses") ? 'page' : undefined} class={cx("dropdown-nav-link w-dropdown-link", "/licenses")}>Licenses</a>
+                          <a href="/changelog" aria-current={isCurrent("/changelog") ? 'page' : undefined} class={cx("dropdown-nav-link w-dropdown-link", "/changelog")}>Changelog</a>
+                          <a href="/instructions" aria-current={isCurrent("/instructions") ? 'page' : undefined} class={cx("dropdown-nav-link w-dropdown-link", "/instructions")}>Instructions</a>
+                        </div>
+                      </div>
+                    </div>
+                  </nav>
+                </div>
+                <div class="general-button-block is-1">
+                  <a href="/contact" data-wf--primary-button--variant="v2" data-wf-component-id="c53d730e-171f-50a6-6a75-81ac69254d89" data-wf-variant-state="8268b373-4e49-78f4-ac72-c40e647929b5" aria-current={isCurrent("/contact") ? 'page' : undefined} class={cx("primary-button w-variant-8268b373-4e49-78f4-ac72-c40e647929b5 w-inline-block", "/contact")}>
+                    <div class="button-text-block">
+                      <div class="button-text is-01">Book a visit</div>
+                      <div class="button-text is-02">Book a visit</div>
+                    </div>
+                    <div class="button-icon-block"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12" height="12" width="12" class="button-icon button-icon">
+                        <path stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4" stroke="currentColor" d="M1 11L11 1M11 1H3M11 1V9"></path>
+                      </svg></div>
+                  </a>
+                </div>
+              </div>
+            </nav>
+            <div class="nav-button-block">
+              <div class="general-button-block v1">
+                <a href="tel:+442079460142" class="nav-link w-inline-block">
+                  <div class="nav-point w-embed"><svg width="5" height="5" viewbox="0 0 5 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <rect width="5" height="5" rx="2.5" fill="currentColor"></rect>
+                    </svg>
+                  </div>
+                  <div>+44 20 7946 0142</div>
+                </a>
+                <a href="/contact" data-wf--primary-button--variant="v2" data-wf-component-id="c53d730e-171f-50a6-6a75-81ac69254d89" data-wf-variant-state="8268b373-4e49-78f4-ac72-c40e647929b5" aria-current={isCurrent("/contact") ? 'page' : undefined} class={cx("primary-button w-variant-8268b373-4e49-78f4-ac72-c40e647929b5 w-inline-block", "/contact")}>
+                  <div class="button-text-block">
+                    <div class="button-text is-01">Book a visit</div>
+                    <div class="button-text is-02">Book a visit</div>
+                  </div>
+                  <div class="button-icon-block"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12" height="12" width="12" class="button-icon button-icon">
+                      <path stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4" stroke="currentColor" d="M1 11L11 1M11 1H3M11 1V9"></path>
+                    </svg></div>
+                </a>
+              </div>
+              <div class="general-button-block v2">
+                <a href="/contact" data-wf--primary-button--variant="v2" data-wf-component-id="c53d730e-171f-50a6-6a75-81ac69254d89" data-wf-variant-state="8268b373-4e49-78f4-ac72-c40e647929b5" aria-current={isCurrent("/contact") ? 'page' : undefined} class={cx("primary-button w-variant-8268b373-4e49-78f4-ac72-c40e647929b5 w-inline-block", "/contact")}>
+                  <div class="button-text-block">
+                    <div class="button-text is-01">Book a visit</div>
+                    <div class="button-text is-02">Book a visit</div>
+                  </div>
+                  <div class="button-icon-block"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12" height="12" width="12" class="button-icon button-icon">
+                      <path stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4" stroke="currentColor" d="M1 11L11 1M11 1H3M11 1V9"></path>
+                    </svg></div>
+                </a>
+              </div>
+              <div class="menu-button-block">
+                <div class="menu-open-button w-nav-button">
+                  <div class="menu-button-icon w-icon-nav-menu"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>

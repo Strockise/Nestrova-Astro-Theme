@@ -1,0 +1,46 @@
+---
+/**
+ * Specialist page, one per published Strapi team member: /team-member/[slug].
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Hero from '../../components/sections/team-member/Hero.astro';
+import MemberBody from '../../components/sections/team-member/MemberBody.astro';
+import Cta from '../../components/sections/shared/Cta.astro';
+import { getTeamMembers, type TeamMember } from '../../lib/strapi';
+import { site } from '../../config/site';
+
+export async function getStaticPaths() {
+  const members = await getTeamMembers();
+  return members.map((member) => ({ params: { slug: member.slug }, props: { member } }));
+}
+
+interface Props {
+  member: TeamMember;
+}
+
+const { member } = Astro.props;
+const image = member.portrait?.url;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: member.name,
+  jobTitle: member.role,
+  image: image && Astro.site ? new URL(image, Astro.site).href : image,
+  worksFor: { '@type': 'Organization', name: site.name },
+};
+---
+
+<BaseLayout
+  title={`${member.name}, ${member.role}`}
+  description={member.quote ?? undefined}
+  image={image}
+  page="teamMember"
+  darkHeader
+  jsonLd={jsonLd}
+>
+  <main class="main-wrapper">
+    <Hero member={member} />
+    <MemberBody member={member} />
+    <Cta />
+  </main>
+</BaseLayout>

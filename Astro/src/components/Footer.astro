@@ -1,0 +1,96 @@
+---
+/**
+ * Site footer: newsletter form, page links, contact details and back-to-top link.
+ */
+import { isCurrent as matches } from '../config/site';
+
+const path = Astro.url.pathname;
+const isCurrent = (href: string) => matches(path, href);
+const cx = (cls: string, href: string) => (isCurrent(href) ? `${cls} w--current` : cls);
+---
+
+<footer class="section_footer">
+    <div class="container-main">
+      <div class="footer-wrapper">
+        <div class="footer-top-block">
+          <div class="footer-newsletter-block">
+            <h2 class="heading-style-3 text-color-white">The seasonal note.</h2>
+            <div class="footer-summary">
+              <p class="paragraph-main text-color-white-600">One short letter each season on what houses need next. No offers, no discounts, four a year.</p>
+            </div>
+            <div class="footer-form w-form">
+              <form name="" data-name="Newsletter Form" method="get" class="footer-form-inner"><input class="footer-form-field w-input" maxlength="256" name="Email" data-name="Email" aria-label="Newsletter Email Field" placeholder="Email address" type="email" id="field" required=""><input type="submit" data-wait="Please wait..." class="footer-form-button w-button" value=""></form>
+              <div class="success-message w-form-done">
+                <div>Thank you — you are on the list. The next seasonal note arrives at the start of the season.</div>
+              </div>
+              <div class="error-message w-form-fail">
+                <div>Something went wrong. Please check the address and try again.</div>
+              </div>
+            </div>
+          </div>
+          <div class="footer-reach-block">
+            <div class="label-medium text-color-white-600">Reach us directly</div>
+            <a href="tel:+442079460142" class="footer-big-link">+44 20 7946 0142</a>
+            <a href="mailto:care@nestrova.com" class="footer-big-link">care@nestrova.com</a>
+            <div class="paragraph-xsmall text-color-white-600">14 Ardleigh Row, London N1 3QW · Mon–Sat, 8am–7pm</div>
+          </div>
+        </div>
+        <div class="footer-main-content-block">
+          <div class="footer-brand-block">
+            <a href="/" aria-current={isCurrent("/") ? 'page' : undefined} class={cx("logo-block w-inline-block", "/")}>
+              <div class="logo-text text-color-white">Nestrova</div>
+              <div class="logo-dot is-soft"></div>
+            </a>
+            <p class="paragraph-main text-color-white-70">One standing arrangement for cleaning, maintenance, repairs and seasonal care. City-wide since 2014.</p>
+            <div class="footer-social-block">
+              <a href="https://www.instagram.com" class="footer-social-link">Instagram</a>
+              <a href="https://www.linkedin.com" class="footer-social-link">LinkedIn</a>
+              <a href="/blog" aria-current={isCurrent("/blog") ? 'page' : undefined} class={cx("footer-social-link", "/blog")}>Journal</a>
+            </div>
+          </div>
+          <div class="footer-link-block">
+            <div class="label-medium">Pages</div>
+            <a href="/" aria-current={isCurrent("/") ? 'page' : undefined} class={cx("footer-link", "/")}>Home</a>
+            <a href="/about" aria-current={isCurrent("/about") ? 'page' : undefined} class={cx("footer-link", "/about")}>About</a>
+            <a href="/services" aria-current={isCurrent("/services") ? 'page' : undefined} class={cx("footer-link", "/services")}>Services</a>
+            <a href="/specialists" aria-current={isCurrent("/specialists") ? 'page' : undefined} class={cx("footer-link", "/specialists")}>Specialists </a>
+            <a href="/blog" aria-current={isCurrent("/blog") ? 'page' : undefined} class={cx("footer-link", "/blog")}>Blog</a>
+          </div>
+          <div class="footer-link-block">
+            <div class="label-medium">More</div>
+            <a href="/contact" aria-current={isCurrent("/contact") ? 'page' : undefined} class={cx("footer-link", "/contact")}>Contact</a>
+            <a href="/style-guide" aria-current={isCurrent("/style-guide") ? 'page' : undefined} class={cx("footer-link", "/style-guide")}>Style Guide</a>
+            <a href="/licenses" aria-current={isCurrent("/licenses") ? 'page' : undefined} class={cx("footer-link", "/licenses")}>Licenses</a>
+            <a href="/service/recurring-cleaning" class="footer-link">Service Details</a>
+          </div>
+          <div class="footer-link-block">
+            <div class="label-medium">Services</div>
+            <a href="/services" aria-current={isCurrent("/services") ? 'page' : undefined} class={cx("footer-link", "/services")}>Recurring cleaning</a>
+            <a href="/services" aria-current={isCurrent("/services") ? 'page' : undefined} class={cx("footer-link", "/services")}>Maintenance rounds</a>
+            <a href="/services" aria-current={isCurrent("/services") ? 'page' : undefined} class={cx("footer-link", "/services")}>Repairs &amp; fixes</a>
+            <a href="/services" aria-current={isCurrent("/services") ? 'page' : undefined} class={cx("footer-link", "/services")}>Seasonal &amp; exterior</a>
+          </div>
+          <div class="footer-link-block">
+            <div class="label-medium">Template</div>
+            <a href="/changelog" aria-current={isCurrent("/changelog") ? 'page' : undefined} class={cx("footer-link", "/changelog")}>Changelog</a>
+            <a href="/instructions" aria-current={isCurrent("/instructions") ? 'page' : undefined} class={cx("footer-link", "/instructions")}>Instructions</a>
+            <a href="/404" class="footer-link">404 Page</a>
+          </div>
+        </div>
+        <div class="footer-name-block"><img src="/images/Nestrova-Wordmark.svg" loading="lazy" alt="Nestrova wordmark" class="footer-name"></div>
+        <div class="footer-bottom-block">
+          <div class="paragraph-xsmall text-color-white-600">© 2026 Nestrova. All rights reserved.</div>
+          <div class="paragraph-xsmall text-color-white-600">Insured to £5m · DBS-checked specialists · Company 09241184</div>
+          <div class="footer-bottom-link-block">
+            <a href="/" aria-current={isCurrent("/") ? 'page' : undefined} class={cx("footer-bottom-link w-inline-block", "/")}>
+              <div href="https://inks.studio">Back to top</div>
+              <div class="footer-icon w-embed"><svg width="12" height="12" viewbox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M5.99988 11.0767V0.922852M10.523 5.44593L5.99988 0.922852L1.47681 5.44593" stroke="currentColor" stroke-width="1.10769"></path>
+                </svg>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>

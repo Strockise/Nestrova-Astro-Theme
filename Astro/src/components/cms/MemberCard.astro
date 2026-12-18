@@ -1,0 +1,63 @@
+---
+/**
+ * Specialist card (Strapi "Team Member"): `home` is the compact card on the home page;
+ * `page` is the card on the specialists page grid, `slide` the same card in the mobile slider.
+ */
+import { memberUrl, type TeamMember } from '../../lib/strapi';
+
+interface Props {
+  member: TeamMember;
+  variant?: 'home' | 'page' | 'slide';
+}
+
+const { member, variant = 'page' } = Astro.props;
+const url = memberUrl(member);
+const slide = variant === 'slide';
+const alt = member.portrait?.alternativeText || member.name;
+---
+
+{
+  variant === 'home' ? (
+    <div role="listitem" class="w-dyn-item">
+      <a href={url} class="team-singel-card w-inline-block">
+        <div class="team-card-image-block">
+          {member.portrait && <img src={member.portrait.url} loading="lazy" alt={alt} class="team-card-image" />}
+          <div class="service-card-number">{member.memberNumber}</div>
+        </div>
+        <div class="team-card-content-block">
+          <div class="team-card-head-block">
+            <div aria-label="team-title-link" class="team-title-link">
+              <div class="team-card-title">{member.name}</div>
+            </div>
+            <div class="label-medium team-card-role">{member.role}</div>
+          </div>
+          <div class="team-card-meta-block">
+            <div class="label-medium team-card-joined">{member.joined}</div>
+            <div class="label-medium team-card-homes">{member.homesCaredFor}</div>
+          </div>
+        </div>
+      </a>
+    </div>
+  ) : (
+    <div page-scroll-3="" role="listitem" class="w-dyn-item">
+      <div class="team-card-block">
+        <a aria-label="team-card-image-block" href={url} class="team-card-image-block w-inline-block">
+          {member.portrait && <img src={member.portrait.url} loading="lazy" alt={alt} class="team-card-image" />}
+          <div class="services-item-number team-card-number">{member.memberNumber}</div>
+        </a>
+        <div class="team-card-content-block">
+          <div class="team-card-head-block">
+            <a aria-label="specialist-title-link" href={url} class="specialist-title-link w-inline-block">
+              <div class="spacialist-title">{member.name}</div>
+            </a>
+            <div class="label-medium team-card-role">{member.role}</div>
+          </div>
+          <div class="team-card-meta-block">
+            <div class={slide ? 'label-medium team-card-joined' : 'paragraph-small'}>{member.joined}</div>
+            <div class={slide ? 'label-medium team-card-homes' : 'paragraph-small'}>{member.homesCaredFor}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}

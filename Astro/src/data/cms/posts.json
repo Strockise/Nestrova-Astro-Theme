@@ -1,0 +1,2706 @@
+[
+  {
+    "documentId": "x8p4k0uchde697ji567e6kuf",
+    "title": "What a maintenance round actually catches",
+    "slug": "what-a-maintenance-round-actually-catches",
+    "excerpt": "Ninety-five minutes of looking at the parts of a house that only fail when nobody has looked for two years — and the nine faults that announce themselves first.",
+    "publishedOn": "2026-08-12",
+    "readTime": "6 min read",
+    "category": "Maintenance",
+    "intro": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "A maintenance round is not a tidy-up with a clipboard. It is ninety-five minutes of looking at the parts of a house that only fail when nobody has looked at them for two years."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We run about fourteen hundred of them a year across nine boroughs. Every one ends with a written note: what was done, what was found, what is being watched. Eleven years of those notes turn into a fairly boring conclusion — the same nine things account for most of what goes wrong in a London house, and almost all of them announce themselves long before they break."
+          }
+        ]
+      }
+    ],
+    "coverImage": {
+      "url": "/cms/blog_image_9_0c9020af98.webp",
+      "alternativeText": "What a maintenance round actually catches",
+      "caption": null,
+      "width": 1550,
+      "height": 1034
+    },
+    "author": {
+      "name": "Marcus Ilott",
+      "role": "Lead maintenance",
+      "slug": "marcus-ilott"
+    },
+    "sections": [
+      {
+        "title": "The first thing is always water",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Six out of every ten faults we log start with water going somewhere it was not meant to. Not floods — seeps. A waste connection weeping a teaspoon a day under a basin. A shower tray whose sealant has gone chalky at one corner. A gutter joint that only fails in sideways rain, which is why nobody ever sees it happen."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "None of that is dramatic on the day. It becomes dramatic eighteen months later when a chipboard floor has quietly turned to porridge and the ceiling below has started to bloom."
+              }
+            ]
+          },
+          {
+            "type": "quote",
+            "children": [
+              {
+                "type": "text",
+                "text": "“Almost nothing fails suddenly. If somebody looks every month, none of it ever becomes a job.”"
+              }
+            ]
+          },
+          {
+            "type": "quote",
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus Ilott, lead maintenance"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Doors tell you about the building",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "A door that has started to catch on its latch is rarely a door problem. It is usually the frame telling you that something under it has moved — settlement, a wet joist end, a floor that has taken on moisture over a wet autumn."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "So we check every internal door on every round, and we write down which ones have shifted since last time. Three consecutive readings in the same direction and we go looking under the floor rather than planing the door."
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "children": [
+              {
+                "type": "text",
+                "text": ""
+              }
+            ],
+            "image": {
+              "url": "/cms/blog_image_2edb49c0dd.webp",
+              "alternativeText": "Hand fixing a hinge to a window frame with a cordless drill",
+              "caption": null,
+              "width": 1388,
+              "height": 925
+            }
+          },
+          {
+            "type": "heading",
+            "level": 6,
+            "children": [
+              {
+                "type": "text",
+                "text": "Hinge adjusted in September on a house in N5. The same window had been binding for two winters before the household mentioned it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What we photograph, and why",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Everything that changes gets a photograph, taken from the same spot each time. A crack that has not moved in four years is a settled crack and nothing to worry about. The same crack photographed in March and again in November, three millimetres wider, is a conversation with a structural engineer."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Without the photographs it is all memory, and memory is generous. Households remember that something “has always been like that”. The file usually disagrees."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The five-minute fixes",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Seventy-eight per cent of what we find is put right on the same visit, because the parts that fail most often live on the van. There is no call-out, no return trip and no line on an invoice."
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "format": "ordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 01 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Waste connections",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — re-seated and re-sealed, two minutes, before the cupboard floor goes."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 02 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sealant lines",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — cut out and replaced at the first sign of chalking, not after the mould."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 03 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Hinges and latches ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "— adjusted and lubricated, then logged so we can see the drift."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 04 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Extractor filters",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — washed or replaced; a blocked one is why the bathroom keeps sweating."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 05 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Radiator bleeding",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — done in autumn, which is why the heating never becomes an emergency."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What a round actually saves",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "We do not claim it is free money. A standing maintenance round costs from £180 and most houses have twelve of them a year. What it buys is the absence of the four-figure jobs: the floor that had to come up, the ceiling that had to come down, the boiler that failed on the coldest weekend because nobody had looked at the pressure since March."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Across the houses we have kept for five years or more, the average unplanned repair bill is under three hundred pounds a year. That is the whole argument, and it is the only one we make."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 5,
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus has led Nestrova maintenance rounds since 2015 and wrote the twelve-page sequence every round still follows."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "documentId": "ewxdma65ovf0tip62in46ud5",
+    "title": "Sealing, not painting: why the order matters",
+    "slug": "sealing-not-painting-why-the-order-matters",
+    "excerpt": "Paint is the last two per cent of a finishing job. The other ninety-eight is what happens to the timber, the plaster and the joints before the lid comes off the tin.",
+    "publishedOn": "2026-08-02",
+    "readTime": "4 min read",
+    "category": "Finishes",
+    "intro": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "A maintenance round is not a tidy-up with a clipboard. It is ninety-five minutes of looking at the parts of a house that only fail when nobody has looked at them for two years."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We run about fourteen hundred of them a year across nine boroughs. Every one ends with a written note: what was done, what was found, what is being watched. Eleven years of those notes turn into a fairly boring conclusion — the same nine things account for most of what goes wrong in a London house, and almost all of them announce themselves long before they break."
+          }
+        ]
+      }
+    ],
+    "coverImage": {
+      "url": "/cms/blog_image_8_e504e6c93b.webp",
+      "alternativeText": "Sealing, not painting: why the order matters",
+      "caption": null,
+      "width": 1550,
+      "height": 1034
+    },
+    "author": {
+      "name": "Dan Weiss",
+      "role": "Painting and finishes",
+      "slug": "dan-weiss"
+    },
+    "sections": [
+      {
+        "title": "The first thing is always water",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Six out of every ten faults we log start with water going somewhere it was not meant to. Not floods — seeps. A waste connection weeping a teaspoon a day under a basin. A shower tray whose sealant has gone chalky at one corner. A gutter joint that only fails in sideways rain, which is why nobody ever sees it happen."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "None of that is dramatic on the day. It becomes dramatic eighteen months later when a chipboard floor has quietly turned to porridge and the ceiling below has started to bloom."
+              }
+            ]
+          },
+          {
+            "type": "quote",
+            "children": [
+              {
+                "type": "text",
+                "text": "“Almost nothing fails suddenly. If somebody looks every month, none of it ever becomes a job.”"
+              }
+            ]
+          },
+          {
+            "type": "quote",
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus Ilott, lead maintenance"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Doors tell you about the building",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "A door that has started to catch on its latch is rarely a door problem. It is usually the frame telling you that something under it has moved — settlement, a wet joist end, a floor that has taken on moisture over a wet autumn."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "So we check every internal door on every round, and we write down which ones have shifted since last time. Three consecutive readings in the same direction and we go looking under the floor rather than planing the door."
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "children": [
+              {
+                "type": "text",
+                "text": ""
+              }
+            ],
+            "image": {
+              "url": "/cms/blog_image_2edb49c0dd.webp",
+              "alternativeText": "Hand fixing a hinge to a window frame with a cordless drill",
+              "caption": null,
+              "width": 1388,
+              "height": 925
+            }
+          },
+          {
+            "type": "heading",
+            "level": 6,
+            "children": [
+              {
+                "type": "text",
+                "text": "Hinge adjusted in September on a house in N5. The same window had been binding for two winters before the household mentioned it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What we photograph, and why",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Everything that changes gets a photograph, taken from the same spot each time. A crack that has not moved in four years is a settled crack and nothing to worry about. The same crack photographed in March and again in November, three millimetres wider, is a conversation with a structural engineer."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Without the photographs it is all memory, and memory is generous. Households remember that something “has always been like that”. The file usually disagrees."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The five-minute fixes",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Seventy-eight per cent of what we find is put right on the same visit, because the parts that fail most often live on the van. There is no call-out, no return trip and no line on an invoice."
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "format": "ordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 01 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Waste connections",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — re-seated and re-sealed, two minutes, before the cupboard floor goes."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 02 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sealant lines",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — cut out and replaced at the first sign of chalking, not after the mould."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 03 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Hinges and latches ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "— adjusted and lubricated, then logged so we can see the drift."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 04 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Extractor filters",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — washed or replaced; a blocked one is why the bathroom keeps sweating."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 05 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Radiator bleeding",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — done in autumn, which is why the heating never becomes an emergency."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What a round actually saves",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "We do not claim it is free money. A standing maintenance round costs from £180 and most houses have twelve of them a year. What it buys is the absence of the four-figure jobs: the floor that had to come up, the ceiling that had to come down, the boiler that failed on the coldest weekend because nobody had looked at the pressure since March."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Across the houses we have kept for five years or more, the average unplanned repair bill is under three hundred pounds a year. That is the whole argument, and it is the only one we make."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 5,
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus has led Nestrova maintenance rounds since 2015 and wrote the twelve-page sequence every round still follows."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "documentId": "ybdyi3m1kjfpdus0811mh96b",
+    "title": "The seasonal calendar we run every home on",
+    "slug": "the-seasonal-calendar-we-run-every-home-on",
+    "excerpt": "March and October are the two months that decide whether a house has a quiet year. Here is what we do in each, and why the dates are not negotiable.",
+    "publishedOn": "2026-07-21",
+    "readTime": "8 min read",
+    "category": "Seasonal",
+    "intro": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "A maintenance round is not a tidy-up with a clipboard. It is ninety-five minutes of looking at the parts of a house that only fail when nobody has looked at them for two years."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We run about fourteen hundred of them a year across nine boroughs. Every one ends with a written note: what was done, what was found, what is being watched. Eleven years of those notes turn into a fairly boring conclusion — the same nine things account for most of what goes wrong in a London house, and almost all of them announce themselves long before they break."
+          }
+        ]
+      }
+    ],
+    "coverImage": {
+      "url": "/cms/blog_image_7_5ed16c957c.webp",
+      "alternativeText": "The seasonal calendar we run every home on",
+      "caption": null,
+      "width": 1550,
+      "height": 1034
+    },
+    "author": {
+      "name": "Marcus Ilott",
+      "role": "Lead maintenance",
+      "slug": "marcus-ilott"
+    },
+    "sections": [
+      {
+        "title": "The first thing is always water",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Six out of every ten faults we log start with water going somewhere it was not meant to. Not floods — seeps. A waste connection weeping a teaspoon a day under a basin. A shower tray whose sealant has gone chalky at one corner. A gutter joint that only fails in sideways rain, which is why nobody ever sees it happen."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "None of that is dramatic on the day. It becomes dramatic eighteen months later when a chipboard floor has quietly turned to porridge and the ceiling below has started to bloom."
+              }
+            ]
+          },
+          {
+            "type": "quote",
+            "children": [
+              {
+                "type": "text",
+                "text": "“Almost nothing fails suddenly. If somebody looks every month, none of it ever becomes a job.”"
+              }
+            ]
+          },
+          {
+            "type": "quote",
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus Ilott, lead maintenance"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Doors tell you about the building",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "A door that has started to catch on its latch is rarely a door problem. It is usually the frame telling you that something under it has moved — settlement, a wet joist end, a floor that has taken on moisture over a wet autumn."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "So we check every internal door on every round, and we write down which ones have shifted since last time. Three consecutive readings in the same direction and we go looking under the floor rather than planing the door."
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "children": [
+              {
+                "type": "text",
+                "text": ""
+              }
+            ],
+            "image": {
+              "url": "/cms/blog_image_2edb49c0dd.webp",
+              "alternativeText": "Hand fixing a hinge to a window frame with a cordless drill",
+              "caption": null,
+              "width": 1388,
+              "height": 925
+            }
+          },
+          {
+            "type": "heading",
+            "level": 6,
+            "children": [
+              {
+                "type": "text",
+                "text": "Hinge adjusted in September on a house in N5. The same window had been binding for two winters before the household mentioned it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What we photograph, and why",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Everything that changes gets a photograph, taken from the same spot each time. A crack that has not moved in four years is a settled crack and nothing to worry about. The same crack photographed in March and again in November, three millimetres wider, is a conversation with a structural engineer."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Without the photographs it is all memory, and memory is generous. Households remember that something “has always been like that”. The file usually disagrees."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The five-minute fixes",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Seventy-eight per cent of what we find is put right on the same visit, because the parts that fail most often live on the van. There is no call-out, no return trip and no line on an invoice."
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "format": "ordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 01 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Waste connections",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — re-seated and re-sealed, two minutes, before the cupboard floor goes."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 02 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sealant lines",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — cut out and replaced at the first sign of chalking, not after the mould."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 03 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Hinges and latches ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "— adjusted and lubricated, then logged so we can see the drift."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 04 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Extractor filters",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — washed or replaced; a blocked one is why the bathroom keeps sweating."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 05 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Radiator bleeding",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — done in autumn, which is why the heating never becomes an emergency."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What a round actually saves",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "We do not claim it is free money. A standing maintenance round costs from £180 and most houses have twelve of them a year. What it buys is the absence of the four-figure jobs: the floor that had to come up, the ceiling that had to come down, the boiler that failed on the coldest weekend because nobody had looked at the pressure since March."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Across the houses we have kept for five years or more, the average unplanned repair bill is under three hundred pounds a year. That is the whole argument, and it is the only one we make."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 5,
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus has led Nestrova maintenance rounds since 2015 and wrote the twelve-page sequence every round still follows."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "documentId": "zqtasftlgksc7reuyb1m3npw",
+    "title": "Why we stopped using agency staff in 2019",
+    "slug": "why-we-stopped-using-agency-staff-in-2019",
+    "excerpt": "The same two people at the door every week is not a marketing line. It is a staffing decision that cost us a third of our margin for a year and paid for itself in retention.",
+    "publishedOn": "2026-07-09",
+    "readTime": "5 min read",
+    "category": "Standards",
+    "intro": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "A maintenance round is not a tidy-up with a clipboard. It is ninety-five minutes of looking at the parts of a house that only fail when nobody has looked at them for two years."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We run about fourteen hundred of them a year across nine boroughs. Every one ends with a written note: what was done, what was found, what is being watched. Eleven years of those notes turn into a fairly boring conclusion — the same nine things account for most of what goes wrong in a London house, and almost all of them announce themselves long before they break."
+          }
+        ]
+      }
+    ],
+    "coverImage": {
+      "url": "/cms/blog_image_6_db4c72134f.webp",
+      "alternativeText": "Why we stopped using agency staff in 2019",
+      "caption": null,
+      "width": 1550,
+      "height": 1034
+    },
+    "author": {
+      "name": "Emeka Nwosu",
+      "role": "Standards and training",
+      "slug": "emeka-nwosu"
+    },
+    "sections": [
+      {
+        "title": "The first thing is always water",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Six out of every ten faults we log start with water going somewhere it was not meant to. Not floods — seeps. A waste connection weeping a teaspoon a day under a basin. A shower tray whose sealant has gone chalky at one corner. A gutter joint that only fails in sideways rain, which is why nobody ever sees it happen."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "None of that is dramatic on the day. It becomes dramatic eighteen months later when a chipboard floor has quietly turned to porridge and the ceiling below has started to bloom."
+              }
+            ]
+          },
+          {
+            "type": "quote",
+            "children": [
+              {
+                "type": "text",
+                "text": "“Almost nothing fails suddenly. If somebody looks every month, none of it ever becomes a job.”"
+              }
+            ]
+          },
+          {
+            "type": "quote",
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus Ilott, lead maintenance"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Doors tell you about the building",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "A door that has started to catch on its latch is rarely a door problem. It is usually the frame telling you that something under it has moved — settlement, a wet joist end, a floor that has taken on moisture over a wet autumn."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "So we check every internal door on every round, and we write down which ones have shifted since last time. Three consecutive readings in the same direction and we go looking under the floor rather than planing the door."
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "children": [
+              {
+                "type": "text",
+                "text": ""
+              }
+            ],
+            "image": {
+              "url": "/cms/blog_image_2edb49c0dd.webp",
+              "alternativeText": "Hand fixing a hinge to a window frame with a cordless drill",
+              "caption": null,
+              "width": 1388,
+              "height": 925
+            }
+          },
+          {
+            "type": "heading",
+            "level": 6,
+            "children": [
+              {
+                "type": "text",
+                "text": "Hinge adjusted in September on a house in N5. The same window had been binding for two winters before the household mentioned it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What we photograph, and why",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Everything that changes gets a photograph, taken from the same spot each time. A crack that has not moved in four years is a settled crack and nothing to worry about. The same crack photographed in March and again in November, three millimetres wider, is a conversation with a structural engineer."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Without the photographs it is all memory, and memory is generous. Households remember that something “has always been like that”. The file usually disagrees."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The five-minute fixes",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Seventy-eight per cent of what we find is put right on the same visit, because the parts that fail most often live on the van. There is no call-out, no return trip and no line on an invoice."
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "format": "ordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 01 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Waste connections",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — re-seated and re-sealed, two minutes, before the cupboard floor goes."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 02 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sealant lines",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — cut out and replaced at the first sign of chalking, not after the mould."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 03 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Hinges and latches ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "— adjusted and lubricated, then logged so we can see the drift."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 04 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Extractor filters",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — washed or replaced; a blocked one is why the bathroom keeps sweating."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 05 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Radiator bleeding",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — done in autumn, which is why the heating never becomes an emergency."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What a round actually saves",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "We do not claim it is free money. A standing maintenance round costs from £180 and most houses have twelve of them a year. What it buys is the absence of the four-figure jobs: the floor that had to come up, the ceiling that had to come down, the boiler that failed on the coldest weekend because nobody had looked at the pressure since March."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Across the houses we have kept for five years or more, the average unplanned repair bill is under three hundred pounds a year. That is the whole argument, and it is the only one we make."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 5,
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus has led Nestrova maintenance rounds since 2015 and wrote the twelve-page sequence every round still follows."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "documentId": "ajnyakw9bdmvvgc3lq18ucsr",
+    "title": "The five minutes that save a boiler in November",
+    "slug": "the-five-minutes-that-save-a-boiler-in-november",
+    "excerpt": "Pressure, bleed, filter, flue, log. Five checks in October that have cut our winter heating call-outs by two thirds.",
+    "publishedOn": "2026-06-24",
+    "readTime": "7 min read",
+    "category": "Systems",
+    "intro": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "A maintenance round is not a tidy-up with a clipboard. It is ninety-five minutes of looking at the parts of a house that only fail when nobody has looked at them for two years."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We run about fourteen hundred of them a year across nine boroughs. Every one ends with a written note: what was done, what was found, what is being watched. Eleven years of those notes turn into a fairly boring conclusion — the same nine things account for most of what goes wrong in a London house, and almost all of them announce themselves long before they break."
+          }
+        ]
+      }
+    ],
+    "coverImage": {
+      "url": "/cms/blog_image_5_1_f80dd252cf.webp",
+      "alternativeText": "The five minutes that save a boiler in November",
+      "caption": null,
+      "width": 1550,
+      "height": 1034
+    },
+    "author": {
+      "name": "Emre Aydın",
+      "role": "Plumbing and systems",
+      "slug": "emre-aydin"
+    },
+    "sections": [
+      {
+        "title": "The first thing is always water",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Six out of every ten faults we log start with water going somewhere it was not meant to. Not floods — seeps. A waste connection weeping a teaspoon a day under a basin. A shower tray whose sealant has gone chalky at one corner. A gutter joint that only fails in sideways rain, which is why nobody ever sees it happen."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "None of that is dramatic on the day. It becomes dramatic eighteen months later when a chipboard floor has quietly turned to porridge and the ceiling below has started to bloom."
+              }
+            ]
+          },
+          {
+            "type": "quote",
+            "children": [
+              {
+                "type": "text",
+                "text": "“Almost nothing fails suddenly. If somebody looks every month, none of it ever becomes a job.”"
+              }
+            ]
+          },
+          {
+            "type": "quote",
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus Ilott, lead maintenance"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Doors tell you about the building",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "A door that has started to catch on its latch is rarely a door problem. It is usually the frame telling you that something under it has moved — settlement, a wet joist end, a floor that has taken on moisture over a wet autumn."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "So we check every internal door on every round, and we write down which ones have shifted since last time. Three consecutive readings in the same direction and we go looking under the floor rather than planing the door."
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "children": [
+              {
+                "type": "text",
+                "text": ""
+              }
+            ],
+            "image": {
+              "url": "/cms/blog_image_2edb49c0dd.webp",
+              "alternativeText": "Hand fixing a hinge to a window frame with a cordless drill",
+              "caption": null,
+              "width": 1388,
+              "height": 925
+            }
+          },
+          {
+            "type": "heading",
+            "level": 6,
+            "children": [
+              {
+                "type": "text",
+                "text": "Hinge adjusted in September on a house in N5. The same window had been binding for two winters before the household mentioned it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What we photograph, and why",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Everything that changes gets a photograph, taken from the same spot each time. A crack that has not moved in four years is a settled crack and nothing to worry about. The same crack photographed in March and again in November, three millimetres wider, is a conversation with a structural engineer."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Without the photographs it is all memory, and memory is generous. Households remember that something “has always been like that”. The file usually disagrees."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The five-minute fixes",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Seventy-eight per cent of what we find is put right on the same visit, because the parts that fail most often live on the van. There is no call-out, no return trip and no line on an invoice."
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "format": "ordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 01 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Waste connections",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — re-seated and re-sealed, two minutes, before the cupboard floor goes."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 02 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sealant lines",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — cut out and replaced at the first sign of chalking, not after the mould."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 03 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Hinges and latches ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "— adjusted and lubricated, then logged so we can see the drift."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 04 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Extractor filters",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — washed or replaced; a blocked one is why the bathroom keeps sweating."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 05 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Radiator bleeding",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — done in autumn, which is why the heating never becomes an emergency."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What a round actually saves",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "We do not claim it is free money. A standing maintenance round costs from £180 and most houses have twelve of them a year. What it buys is the absence of the four-figure jobs: the floor that had to come up, the ceiling that had to come down, the boiler that failed on the coldest weekend because nobody had looked at the pressure since March."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Across the houses we have kept for five years or more, the average unplanned repair bill is under three hundred pounds a year. That is the whole argument, and it is the only one we make."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 5,
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus has led Nestrova maintenance rounds since 2015 and wrote the twelve-page sequence every round still follows."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "documentId": "tx9oa3t9rw9mjdv64vjpvkaw",
+    "title": "What a maintenance round actually catches",
+    "slug": "what-a-maintenance-round-actually-catches-2",
+    "excerpt": "A recurring clean is not a list of rooms. It is a sequence, worked the same way every visit, so that nothing depends on who remembered what.",
+    "publishedOn": "2026-06-11",
+    "readTime": "5 min read",
+    "category": "Cleaning",
+    "intro": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "A maintenance round is not a tidy-up with a clipboard. It is ninety-five minutes of looking at the parts of a house that only fail when nobody has looked at them for two years."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We run about fourteen hundred of them a year across nine boroughs. Every one ends with a written note: what was done, what was found, what is being watched. Eleven years of those notes turn into a fairly boring conclusion — the same nine things account for most of what goes wrong in a London house, and almost all of them announce themselves long before they break."
+          }
+        ]
+      }
+    ],
+    "coverImage": {
+      "url": "/cms/blog_image_2_d2ba87a924.webp",
+      "alternativeText": "Sealing, not painting: why the order matters",
+      "caption": null,
+      "width": 1550,
+      "height": 1034
+    },
+    "author": {
+      "name": "Reuben Okonjo",
+      "role": "Cleaning lead",
+      "slug": "reuben-okonjo"
+    },
+    "sections": [
+      {
+        "title": "The first thing is always water",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Six out of every ten faults we log start with water going somewhere it was not meant to. Not floods — seeps. A waste connection weeping a teaspoon a day under a basin. A shower tray whose sealant has gone chalky at one corner. A gutter joint that only fails in sideways rain, which is why nobody ever sees it happen."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "None of that is dramatic on the day. It becomes dramatic eighteen months later when a chipboard floor has quietly turned to porridge and the ceiling below has started to bloom."
+              }
+            ]
+          },
+          {
+            "type": "quote",
+            "children": [
+              {
+                "type": "text",
+                "text": "“Almost nothing fails suddenly. If somebody looks every month, none of it ever becomes a job.”"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus Ilott, lead maintenance"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Doors tell you about the building",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "A door that has started to catch on its latch is rarely a door problem. It is usually the frame telling you that something under it has moved — settlement, a wet joist end, a floor that has taken on moisture over a wet autumn."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "So we check every internal door on every round, and we write down which ones have shifted since last time. Three consecutive readings in the same direction and we go looking under the floor rather than planing the door."
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "children": [
+              {
+                "type": "text",
+                "text": ""
+              }
+            ],
+            "image": {
+              "url": "/cms/blog_image_2edb49c0dd.webp",
+              "alternativeText": "Hand fixing a hinge to a window frame with a cordless drill",
+              "caption": null,
+              "width": 1388,
+              "height": 925
+            }
+          },
+          {
+            "type": "heading",
+            "level": 6,
+            "children": [
+              {
+                "type": "text",
+                "text": "Hinge adjusted in September on a house in N5. The same window had been binding for two winters before the household mentioned it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What we photograph, and why",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Everything that changes gets a photograph, taken from the same spot each time. A crack that has not moved in four years is a settled crack and nothing to worry about. The same crack photographed in March and again in November, three millimetres wider, is a conversation with a structural engineer."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Without the photographs it is all memory, and memory is generous. Households remember that something “has always been like that”. The file usually disagrees."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The five-minute fixes",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Seventy-eight per cent of what we find is put right on the same visit, because the parts that fail most often live on the van. There is no call-out, no return trip and no line on an invoice."
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "format": "ordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 01 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Waste connections",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — re-seated and re-sealed, two minutes, before the cupboard floor goes."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 02 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sealant lines",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — cut out and replaced at the first sign of chalking, not after the mould."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 03 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Hinges and latches ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "— adjusted and lubricated, then logged so we can see the drift."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 04 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Extractor filters",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — washed or replaced; a blocked one is why the bathroom keeps sweating."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 05 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Radiator bleeding",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — done in autumn, which is why the heating never becomes an emergency."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What a round actually saves",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "We do not claim it is free money. A standing maintenance round costs from £180 and most houses have twelve of them a year. What it buys is the absence of the four-figure jobs: the floor that had to come up, the ceiling that had to come down, the boiler that failed on the coldest weekend because nobody had looked at the pressure since March."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Across the houses we have kept for five years or more, the average unplanned repair bill is under three hundred pounds a year. That is the whole argument, and it is the only one we make."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 5,
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus has led Nestrova maintenance rounds since 2015 and wrote the twelve-page sequence every round still follows."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "documentId": "ehzo4rpmm033gvtax6xbch7z",
+    "title": "Sealing, not painting: why the order matters",
+    "slug": "sealing-not-painting-why-the-order-matters-2",
+    "excerpt": "A recurring clean is not a list of rooms. It is a sequence, worked the same way every visit, so that nothing depends on who remembered what.",
+    "publishedOn": "2026-06-11",
+    "readTime": "5 min read",
+    "category": "Cleaning",
+    "intro": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "A maintenance round is not a tidy-up with a clipboard. It is ninety-five minutes of looking at the parts of a house that only fail when nobody has looked at them for two years."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We run about fourteen hundred of them a year across nine boroughs. Every one ends with a written note: what was done, what was found, what is being watched. Eleven years of those notes turn into a fairly boring conclusion — the same nine things account for most of what goes wrong in a London house, and almost all of them announce themselves long before they break."
+          }
+        ]
+      }
+    ],
+    "coverImage": {
+      "url": "/cms/blog_image_2_d2ba87a924.webp",
+      "alternativeText": "Sealing, not painting: why the order matters",
+      "caption": null,
+      "width": 1550,
+      "height": 1034
+    },
+    "author": {
+      "name": "Reuben Okonjo",
+      "role": "Cleaning lead",
+      "slug": "reuben-okonjo"
+    },
+    "sections": [
+      {
+        "title": "The first thing is always water",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Six out of every ten faults we log start with water going somewhere it was not meant to. Not floods — seeps. A waste connection weeping a teaspoon a day under a basin. A shower tray whose sealant has gone chalky at one corner. A gutter joint that only fails in sideways rain, which is why nobody ever sees it happen."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "None of that is dramatic on the day. It becomes dramatic eighteen months later when a chipboard floor has quietly turned to porridge and the ceiling below has started to bloom."
+              }
+            ]
+          },
+          {
+            "type": "quote",
+            "children": [
+              {
+                "type": "text",
+                "text": "“Almost nothing fails suddenly. If somebody looks every month, none of it ever becomes a job.”"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus Ilott, lead maintenance"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Doors tell you about the building",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "A door that has started to catch on its latch is rarely a door problem. It is usually the frame telling you that something under it has moved — settlement, a wet joist end, a floor that has taken on moisture over a wet autumn."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "So we check every internal door on every round, and we write down which ones have shifted since last time. Three consecutive readings in the same direction and we go looking under the floor rather than planing the door."
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "children": [
+              {
+                "type": "text",
+                "text": ""
+              }
+            ],
+            "image": {
+              "url": "/cms/blog_image_2edb49c0dd.webp",
+              "alternativeText": "Hand fixing a hinge to a window frame with a cordless drill",
+              "caption": null,
+              "width": 1388,
+              "height": 925
+            }
+          },
+          {
+            "type": "heading",
+            "level": 6,
+            "children": [
+              {
+                "type": "text",
+                "text": "Hinge adjusted in September on a house in N5. The same window had been binding for two winters before the household mentioned it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What we photograph, and why",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Everything that changes gets a photograph, taken from the same spot each time. A crack that has not moved in four years is a settled crack and nothing to worry about. The same crack photographed in March and again in November, three millimetres wider, is a conversation with a structural engineer."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Without the photographs it is all memory, and memory is generous. Households remember that something “has always been like that”. The file usually disagrees."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The five-minute fixes",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Seventy-eight per cent of what we find is put right on the same visit, because the parts that fail most often live on the van. There is no call-out, no return trip and no line on an invoice."
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "format": "ordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 01 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Waste connections",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — re-seated and re-sealed, two minutes, before the cupboard floor goes."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 02 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sealant lines",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — cut out and replaced at the first sign of chalking, not after the mould."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 03 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Hinges and latches ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "— adjusted and lubricated, then logged so we can see the drift."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 04 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Extractor filters",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — washed or replaced; a blocked one is why the bathroom keeps sweating."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 05 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Radiator bleeding",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — done in autumn, which is why the heating never becomes an emergency."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What a round actually saves",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "We do not claim it is free money. A standing maintenance round costs from £180 and most houses have twelve of them a year. What it buys is the absence of the four-figure jobs: the floor that had to come up, the ceiling that had to come down, the boiler that failed on the coldest weekend because nobody had looked at the pressure since March."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Across the houses we have kept for five years or more, the average unplanned repair bill is under three hundred pounds a year. That is the whole argument, and it is the only one we make."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 5,
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus has led Nestrova maintenance rounds since 2015 and wrote the twelve-page sequence every round still follows."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "documentId": "raz6suarnaol79ll3gzylvug",
+    "title": "The seasonal calendar we run every home on",
+    "slug": "the-seasonal-calendar-we-run-every-home-on-2",
+    "excerpt": "A recurring clean is not a list of rooms. It is a sequence, worked the same way every visit, so that nothing depends on who remembered what.",
+    "publishedOn": "2026-06-11",
+    "readTime": "5 min read",
+    "category": "Cleaning",
+    "intro": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "A maintenance round is not a tidy-up with a clipboard. It is ninety-five minutes of looking at the parts of a house that only fail when nobody has looked at them for two years."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We run about fourteen hundred of them a year across nine boroughs. Every one ends with a written note: what was done, what was found, what is being watched. Eleven years of those notes turn into a fairly boring conclusion — the same nine things account for most of what goes wrong in a London house, and almost all of them announce themselves long before they break."
+          }
+        ]
+      }
+    ],
+    "coverImage": {
+      "url": "/cms/blog_image_3_6349105ffd.webp",
+      "alternativeText": "The seasonal calendar we run every home on",
+      "caption": null,
+      "width": 1550,
+      "height": 1034
+    },
+    "author": {
+      "name": "Reuben Okonjo",
+      "role": "Cleaning lead",
+      "slug": "reuben-okonjo"
+    },
+    "sections": [
+      {
+        "title": "The first thing is always water",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Six out of every ten faults we log start with water going somewhere it was not meant to. Not floods — seeps. A waste connection weeping a teaspoon a day under a basin. A shower tray whose sealant has gone chalky at one corner. A gutter joint that only fails in sideways rain, which is why nobody ever sees it happen."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "None of that is dramatic on the day. It becomes dramatic eighteen months later when a chipboard floor has quietly turned to porridge and the ceiling below has started to bloom."
+              }
+            ]
+          },
+          {
+            "type": "quote",
+            "children": [
+              {
+                "type": "text",
+                "text": "“Almost nothing fails suddenly. If somebody looks every month, none of it ever becomes a job.”"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus Ilott, lead maintenance"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Doors tell you about the building",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "A door that has started to catch on its latch is rarely a door problem. It is usually the frame telling you that something under it has moved — settlement, a wet joist end, a floor that has taken on moisture over a wet autumn."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "So we check every internal door on every round, and we write down which ones have shifted since last time. Three consecutive readings in the same direction and we go looking under the floor rather than planing the door."
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "children": [
+              {
+                "type": "text",
+                "text": ""
+              }
+            ],
+            "image": {
+              "url": "/cms/blog_image_2edb49c0dd.webp",
+              "alternativeText": "Hand fixing a hinge to a window frame with a cordless drill",
+              "caption": null,
+              "width": 1388,
+              "height": 925
+            }
+          },
+          {
+            "type": "heading",
+            "level": 6,
+            "children": [
+              {
+                "type": "text",
+                "text": "Hinge adjusted in September on a house in N5. The same window had been binding for two winters before the household mentioned it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What we photograph, and why",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Everything that changes gets a photograph, taken from the same spot each time. A crack that has not moved in four years is a settled crack and nothing to worry about. The same crack photographed in March and again in November, three millimetres wider, is a conversation with a structural engineer."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Without the photographs it is all memory, and memory is generous. Households remember that something “has always been like that”. The file usually disagrees."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The five-minute fixes",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Seventy-eight per cent of what we find is put right on the same visit, because the parts that fail most often live on the van. There is no call-out, no return trip and no line on an invoice."
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "format": "ordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 01 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Waste connections",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — re-seated and re-sealed, two minutes, before the cupboard floor goes."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 02 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sealant lines",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — cut out and replaced at the first sign of chalking, not after the mould."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 03 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Hinges and latches ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "— adjusted and lubricated, then logged so we can see the drift."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 04 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Extractor filters",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — washed or replaced; a blocked one is why the bathroom keeps sweating."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 05 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Radiator bleeding",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — done in autumn, which is why the heating never becomes an emergency."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What a round actually saves",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "We do not claim it is free money. A standing maintenance round costs from £180 and most houses have twelve of them a year. What it buys is the absence of the four-figure jobs: the floor that had to come up, the ceiling that had to come down, the boiler that failed on the coldest weekend because nobody had looked at the pressure since March."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Across the houses we have kept for five years or more, the average unplanned repair bill is under three hundred pounds a year. That is the whole argument, and it is the only one we make."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 5,
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus has led Nestrova maintenance rounds since 2015 and wrote the twelve-page sequence every round still follows."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "documentId": "n946eo75waxsvs7hfmws128x",
+    "title": "How a forty-seven point round is built",
+    "slug": "how-a-forty-seven-point-round-is-built",
+    "excerpt": "A recurring clean is not a list of rooms. It is a sequence, worked the same way every visit, so that nothing depends on who remembered what.",
+    "publishedOn": "2026-06-11",
+    "readTime": "5 min read",
+    "category": "Cleaning",
+    "intro": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "A maintenance round is not a tidy-up with a clipboard. It is ninety-five minutes of looking at the parts of a house that only fail when nobody has looked at them for two years."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We run about fourteen hundred of them a year across nine boroughs. Every one ends with a written note: what was done, what was found, what is being watched. Eleven years of those notes turn into a fairly boring conclusion — the same nine things account for most of what goes wrong in a London house, and almost all of them announce themselves long before they break."
+          }
+        ]
+      }
+    ],
+    "coverImage": {
+      "url": "/cms/blog_image_4_d518362a4f.webp",
+      "alternativeText": "How a forty-seven point round is built",
+      "caption": null,
+      "width": 1550,
+      "height": 1034
+    },
+    "author": {
+      "name": "Reuben Okonjo",
+      "role": "Cleaning lead",
+      "slug": "reuben-okonjo"
+    },
+    "sections": [
+      {
+        "title": "The first thing is always water",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Six out of every ten faults we log start with water going somewhere it was not meant to. Not floods — seeps. A waste connection weeping a teaspoon a day under a basin. A shower tray whose sealant has gone chalky at one corner. A gutter joint that only fails in sideways rain, which is why nobody ever sees it happen."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "None of that is dramatic on the day. It becomes dramatic eighteen months later when a chipboard floor has quietly turned to porridge and the ceiling below has started to bloom."
+              }
+            ]
+          },
+          {
+            "type": "quote",
+            "children": [
+              {
+                "type": "text",
+                "text": "“Almost nothing fails suddenly. If somebody looks every month, none of it ever becomes a job.”"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus Ilott, lead maintenance"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Doors tell you about the building",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "A door that has started to catch on its latch is rarely a door problem. It is usually the frame telling you that something under it has moved — settlement, a wet joist end, a floor that has taken on moisture over a wet autumn."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "So we check every internal door on every round, and we write down which ones have shifted since last time. Three consecutive readings in the same direction and we go looking under the floor rather than planing the door."
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "children": [
+              {
+                "type": "text",
+                "text": ""
+              }
+            ],
+            "image": {
+              "url": "/cms/blog_image_2edb49c0dd.webp",
+              "alternativeText": "Hand fixing a hinge to a window frame with a cordless drill",
+              "caption": null,
+              "width": 1388,
+              "height": 925
+            }
+          },
+          {
+            "type": "heading",
+            "level": 6,
+            "children": [
+              {
+                "type": "text",
+                "text": "Hinge adjusted in September on a house in N5. The same window had been binding for two winters before the household mentioned it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What we photograph, and why",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Everything that changes gets a photograph, taken from the same spot each time. A crack that has not moved in four years is a settled crack and nothing to worry about. The same crack photographed in March and again in November, three millimetres wider, is a conversation with a structural engineer."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Without the photographs it is all memory, and memory is generous. Households remember that something “has always been like that”. The file usually disagrees."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The five-minute fixes",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Seventy-eight per cent of what we find is put right on the same visit, because the parts that fail most often live on the van. There is no call-out, no return trip and no line on an invoice."
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "format": "ordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 01 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Waste connections",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — re-seated and re-sealed, two minutes, before the cupboard floor goes."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 02 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sealant lines",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — cut out and replaced at the first sign of chalking, not after the mould."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 03 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Hinges and latches ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "— adjusted and lubricated, then logged so we can see the drift."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 04 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Extractor filters",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — washed or replaced; a blocked one is why the bathroom keeps sweating."
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": " 05 "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Radiator bleeding",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " — done in autumn, which is why the heating never becomes an emergency."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What a round actually saves",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "We do not claim it is free money. A standing maintenance round costs from £180 and most houses have twelve of them a year. What it buys is the absence of the four-figure jobs: the floor that had to come up, the ceiling that had to come down, the boiler that failed on the coldest weekend because nobody had looked at the pressure since March."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Across the houses we have kept for five years or more, the average unplanned repair bill is under three hundred pounds a year. That is the whole argument, and it is the only one we make."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 5,
+            "children": [
+              {
+                "type": "text",
+                "text": "Marcus has led Nestrova maintenance rounds since 2015 and wrote the twelve-page sequence every round still follows."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

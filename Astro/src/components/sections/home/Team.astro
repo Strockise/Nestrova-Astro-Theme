@@ -1,0 +1,53 @@
+---
+/** Home page specialists: the first four team members (Strapi). */
+import MemberCard from '../../cms/MemberCard.astro';
+import EmptyList from '../../cms/EmptyList.astro';
+import { getTeamMembers } from '../../../lib/strapi';
+
+const members = (await getTeamMembers()).slice(0, 4);
+---
+
+<section id="team" class="section_team">
+      <div class="container-main">
+        <div class="section-gap">
+          <div class="team-wrapper">
+            <div class="section-heading-block is-flex-mobile">
+              <div class="section-heading-left-block max-width-42-rem">
+                <div page-scroll-1="" class="section-subtitle-block">
+                  <div class="subtitle-dot"></div>
+                  <div class="subtitle-text">(05) Team</div>
+                </div>
+                <h2 heading-style-2="" class="heading-style-2">The people who will be in your house.</h2>
+              </div>
+              <div class="section-heading-right-block">
+                <p page-scroll-3="" class="paragraph-main section-summary-block">Employed by us, DBS-checked and insured. Each household keeps the same specialists year after year.</p>
+                <div page-scroll-3="" class="section-button-block">
+                  <a href="/specialists" data-wf--primary-button--variant="base" data-wf-component-id="c53d730e-171f-50a6-6a75-81ac69254d89" data-wf-variant-state="base" class="primary-button w-inline-block">
+                    <div class="button-text-block">
+                      <div class="button-text is-01">See all specialists</div>
+                      <div class="button-text is-02">See all specialists</div>
+                    </div>
+                    <div class="button-icon-block"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12" height="12" width="12" class="button-icon button-icon">
+                        <path stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4" stroke="currentColor" d="M1 11L11 1M11 1H3M11 1V9"></path>
+                      </svg></div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="team-collection-block">
+              <div class="w-dyn-list">
+                {
+                  members.length ? (
+                    <div list-scroll="" role="list" class="team-collection-list w-dyn-items">
+                      {members.map((item) => <MemberCard member={item} variant="home" />)}
+                    </div>
+                  ) : (
+                    <EmptyList />
+                  )
+                }
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

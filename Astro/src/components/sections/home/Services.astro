@@ -1,0 +1,62 @@
+---
+/** Home page services: the first four services (Strapi). */
+import ServiceCard from '../../cms/ServiceCard.astro';
+import EmptyList from '../../cms/EmptyList.astro';
+import { getServices } from '../../../lib/strapi';
+
+const services = (await getServices()).slice(0, 4);
+---
+
+<section id="services" class="section_services">
+      <div class="section-gap">
+        <div class="container-main">
+          <div class="services-wrapper">
+            <div class="section-heading-block is-flex-mobile">
+              <div class="section-heading-left-block max-width-40-rem">
+                <div page-scroll-1="" class="section-subtitle-block">
+                  <div class="subtitle-dot"></div>
+                  <div class="subtitle-text">(02) Services</div>
+                </div>
+                <h2 heading-style-2="" class="heading-style-2 is-maxwidth">Everything a home asks for.</h2>
+              </div>
+              <div class="service-summary-block">
+                <p page-scroll-2="" class="paragraph-main section-summary-block">The four lines most households start with. Take the whole arrangement, or add each one as the house needs it.</p>
+                <div page-scroll-3="" class="section-button-block">
+                  <a href="/services" data-wf--primary-button--variant="base" data-wf-component-id="c53d730e-171f-50a6-6a75-81ac69254d89" data-wf-variant-state="base" class="primary-button w-inline-block">
+                    <div class="button-text-block">
+                      <div class="button-text is-01">All services</div>
+                      <div class="button-text is-02">All services</div>
+                    </div>
+                    <div class="button-icon-block"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12" height="12" width="12" class="button-icon button-icon">
+                        <path stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4" stroke="currentColor" d="M1 11L11 1M11 1H3M11 1V9"></path>
+                      </svg></div>
+                  </a>
+                  <a href="/contact" data-wf--secondary-button--variant="v2" data-wf-component-id="bf921de8-782a-acfd-769d-938f9713dec1" data-wf-variant-state="eac2a8ff-875d-008a-bb35-8e1c10692f90" class="secondary-button w-variant-eac2a8ff-875d-008a-bb35-8e1c10692f90 w-inline-block">
+                    <div class="button-text-block">
+                      <div class="button-text is-01">Request a quote</div>
+                      <div class="button-text is-02">Request a quote</div>
+                    </div>
+                    <div class="button-icon-block w-variant-eac2a8ff-875d-008a-bb35-8e1c10692f90"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12" height="12" width="12" class="button-icon button-icon">
+                        <path stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4" stroke="currentColor" d="M1 11L11 1M11 1H3M11 1V9"></path>
+                      </svg></div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="services-collection-block">
+              <div class="w-dyn-list">
+                {
+                  services.length ? (
+                    <div role="list" class="services-collection-list is-gap w-dyn-items">
+                      {services.map((item) => <ServiceCard service={item} variant="home" />)}
+                    </div>
+                  ) : (
+                    <EmptyList />
+                  )
+                }
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

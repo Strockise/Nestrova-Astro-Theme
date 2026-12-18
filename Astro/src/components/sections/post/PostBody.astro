@@ -1,0 +1,94 @@
+---
+/**
+ * Journal post body: author and facts sidebar, "In this piece" contents built from the post's
+ * sections, then the intro and each section (Strapi rich text).
+ */
+import { renderBlocks } from '../../../lib/blocks';
+import { formatShortDate, pad, readingMinutes, type Post } from '../../../lib/strapi';
+
+interface Props {
+  post: Post;
+  /** Position of the post in the journal, oldest first, and the number of posts. */
+  entry: number;
+  total: number;
+}
+
+const { post, entry, total } = Astro.props;
+const WORDS = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+const sections = (post.sections ?? []).map((section, i) => ({ ...section, id: `Summary-${WORDS[i] ?? i + 1}` }));
+---
+
+<section class="section_blog-details">
+      <div class="container-main">
+        <div class="section-gap">
+          <div class="blog-details-wrapper">
+            <div page-scroll-1="" class="blog-details-side-block">
+              <div class="section-subtitle-block">
+                <div class="subtitle-dot"></div>
+                <div class="subtitle-text">(02) The piece</div>
+              </div>
+              <div class="blog-details-left">
+                <div class="blog-author-card">
+                  <div class="paragraph-small is-uppercase">Written by</div>
+                  <div class="blog-author-details"><img src="/images/Avatar.svg" loading="lazy" alt="Portrait of the article author" class="blog-author">
+                    <div class="blog-author-info">
+                      <div class="body-text-base">{post.author?.name}</div>
+                      <div class="paragraph-small">{post.author?.role}</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="blog-details-wrap">
+                  <div class="paragraph-small is-uppercase">Written by</div>
+                  <div class="blog-details-inner-wrap">
+                    <div class="blog-details-inner">
+                      <div class="paragraph-small">Published</div>
+                      <div class="paragraph-main text-color-black text-weight-medium">{formatShortDate(post.publishedOn)}</div>
+                    </div>
+                    <div class="blog-details-inner">
+                      <div class="paragraph-small">Reading time</div>
+                      <div class="paragraph-main text-color-black text-weight-medium">{readingMinutes(post.readTime)}</div>
+                    </div>
+                    <div class="blog-details-inner">
+                      <div class="paragraph-small">Filed under</div>
+                      <div class="paragraph-main text-color-black text-weight-medium">{post.category}</div>
+                    </div>
+                    <div class="blog-details-inner">
+                      <div class="paragraph-small">Entry</div>
+                      <div class="paragraph-main text-color-black text-weight-medium">{entry} of {total}</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="blog-toc-wrapper">
+                  <div class="paragraph-small is-uppercase">In this piece</div>
+                  <div class="blog-toc-wrap">
+                    {
+                      sections.map((section, i) => (
+                        <a href={`#${section.id}`} class="blog-link w-inline-block">
+                          <div class="number">{pad(i + 1)}</div>
+                          <div class="blog-text">{section.title}</div>
+                        </a>
+                      ))
+                    }
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="blog-details-content-block">
+              <div page-scroll-2="" class="blog-details w-richtext" set:html={renderBlocks(post.intro)} />
+              <div class="blog-details-block">
+                {
+                  sections.map((section) => (
+                    <div id={section.id} class="blog-link-summary">
+                      <div page-scroll-2="" class="blog-details w-richtext">
+                        <h3>{section.title}</h3>
+                        <Fragment set:html={renderBlocks(section.body)} />
+                      </div>
+                    </div>
+                  ))
+                }
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

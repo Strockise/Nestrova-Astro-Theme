@@ -1,0 +1,72 @@
+---
+/** Service hero: number and name, headline, summary, price / points tags and image. */
+import type { Service } from '../../../lib/strapi';
+
+interface Props {
+  service: Service;
+}
+
+const { service } = Astro.props;
+const points = (service.checklist ?? []).reduce((sum, area) => sum + (area.points ?? 0), 0);
+---
+
+<section class="section_inner-hero">
+      <div class="container-main">
+        <div class="inner-hero-wrapper">
+          <div class="inner-hero-heading-block is-gap-28">
+            <div class="inner-hero-left-block max-width-35-rem">
+              <div page-load-1="" class="section-subtitle-block is-dark">
+                <div class="subtitle-dot is-soft"></div>
+                <div class="subtitle-text text-color-white-200 service-hero-number">(01) Service {service.serviceNumber} · {service.name}</div>
+              </div>
+              <h1 heading-style-1="" class="heading-style-1 text-color-white service-hero-title">{service.headline}</h1>
+            </div>
+            <div class="inner-hero-right-block">
+              <div class="section-summary-block">
+                <p page-load-3="" class="paragraph-large text-color-white-600 service-hero-summary">{service.summary}</p>
+              </div>
+              <div page-load-4="" class="section-button-block">
+                <a href="/contact" data-wf--primary-button--variant="v2" data-wf-component-id="c53d730e-171f-50a6-6a75-81ac69254d89" data-wf-variant-state="8268b373-4e49-78f4-ac72-c40e647929b5" class="primary-button w-variant-8268b373-4e49-78f4-ac72-c40e647929b5 w-inline-block">
+                  <div class="button-text-block">
+                    <div class="button-text is-01">Book a walkthrough</div>
+                    <div class="button-text is-02">Book a walkthrough</div>
+                  </div>
+                  <div class="button-icon-block"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12" height="12" width="12" class="button-icon button-icon">
+                      <path stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4" stroke="currentColor" d="M1 11L11 1M11 1H3M11 1V9"></path>
+                    </svg></div>
+                </a>
+                <a href="/contact" data-wf--secondary-button--variant="v4" data-wf-component-id="bf921de8-782a-acfd-769d-938f9713dec1" data-wf-variant-state="ff2b9c6d-be98-264b-64e3-49ba8c1a1549" class="secondary-button w-variant-ff2b9c6d-be98-264b-64e3-49ba8c1a1549 w-inline-block">
+                  <div class="button-text-block">
+                    <div class="button-text is-01">See what it costs</div>
+                    <div class="button-text is-02">See what it costs</div>
+                  </div>
+                  <div class="button-icon-block"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12" height="12" width="12" class="button-icon button-icon">
+                      <path stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4" stroke="currentColor" d="M1 11L11 1M11 1H3M11 1V9"></path>
+                    </svg></div>
+                </a>
+              </div>
+              <div page-load-4="" class="spacialist-tag">
+                <div class="blog-tag">
+                  <div class="tag-point"></div>
+                  <div class="text-small">{service.priceFrom}</div>
+                </div>
+                <div class="blog-tag">
+                  <div class="tag-point"></div>
+                  <div class="text-small">Two specialists</div>
+                </div>
+                <div class="blog-tag">
+                  <div class="tag-point"></div>
+                  <div class="text-small">{points} points checked</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div page-load-3="" class="inner-hero-image-block">{service.image && <img src={service.image.url} loading="lazy" alt={service.image.alternativeText || service.name} class="inner-hero-image service-hero-image" />}
+            <div class="hero-tag-block is-right">
+              <div class="subtitle-dot is-soft"></div>
+              <div class="subtitle-text text-color-white-200">Round in progress · Islington</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

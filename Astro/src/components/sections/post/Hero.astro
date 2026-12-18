@@ -1,0 +1,66 @@
+---
+/** Journal post hero: category, title, excerpt, date / read time / category tags and cover image. */
+import { formatDate, type Post } from '../../../lib/strapi';
+
+interface Props {
+  post: Post;
+}
+
+const { post } = Astro.props;
+---
+
+<section class="section_inner-hero">
+      <div class="container-main">
+        <div class="inner-hero-wrapper">
+          <div class="inner-hero-heading-block is-pag">
+            <div class="inner-hero-left-block">
+              <div page-load-1="" class="section-subtitle-block is-dark">
+                <div class="subtitle-dot is-soft"></div>
+                <div class="subtitle-text text-color-white-200 service-hero-number">(01) Journal · {post.category}</div>
+              </div>
+              <h1 heading-style-1="" class="heading-style-1 text-color-white post-hero-title">{post.title}</h1>
+            </div>
+            <div class="blog-summary-wrap">
+              <div class="inner-hero-right-block">
+                <p page-load-3="" class="paragraph-large text-color-white-600 post-hero-excerpt">{post.excerpt}</p>
+              </div>
+              <div page-load-4="" class="blog-button-wrap">
+                <a href="/contact" data-wf--primary-button--variant="v2" data-wf-component-id="c53d730e-171f-50a6-6a75-81ac69254d89" data-wf-variant-state="8268b373-4e49-78f4-ac72-c40e647929b5" class="primary-button w-variant-8268b373-4e49-78f4-ac72-c40e647929b5 w-inline-block">
+                  <div class="button-text-block">
+                    <div class="button-text is-01">Book a visit</div>
+                    <div class="button-text is-02">Book a visit</div>
+                  </div>
+                  <div class="button-icon-block"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12" height="12" width="12" class="button-icon button-icon">
+                      <path stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4" stroke="currentColor" d="M1 11L11 1M11 1H3M11 1V9"></path>
+                    </svg></div>
+                </a>
+                <a href="/services" data-wf--secondary-button--variant="v3" data-wf-component-id="bf921de8-782a-acfd-769d-938f9713dec1" data-wf-variant-state="ca36d809-add6-383f-6d1e-17a4facc22f3" class="secondary-button w-variant-ca36d809-add6-383f-6d1e-17a4facc22f3 w-inline-block">
+                  <div class="button-text-block">
+                    <div class="button-text is-01">Our services</div>
+                    <div class="button-text is-02">Our services</div>
+                  </div>
+                  <div class="button-icon-block w-variant-ca36d809-add6-383f-6d1e-17a4facc22f3"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12" height="12" width="12" class="button-icon button-icon">
+                      <path stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4" stroke="currentColor" d="M1 11L11 1M11 1H3M11 1V9"></path>
+                    </svg></div>
+                </a>
+              </div>
+              <div page-load-4="" class="spacialist-tag">
+                <div class="blog-tag">
+                  <div class="tag-point"></div>
+                  <div class="text-small">{formatDate(post.publishedOn)}</div>
+                </div>
+                <div class="blog-tag">
+                  <div class="tag-point"></div>
+                  <div class="text-small">{post.readTime}</div>
+                </div>
+                <div class="blog-tag">
+                  <div class="tag-point"></div>
+                  <div class="text-small">{post.category}</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div page-load-3="" class="inner-hero-image-block">{post.coverImage && <img src={post.coverImage.url} loading="lazy" alt={post.coverImage.alternativeText || post.title} class="inner-hero-image post-hero-image" />}</div>
+        </div>
+      </div>
+    </section>

@@ -1,0 +1,9 @@
+{
+  "collectionName": "components_service_stats",
+  "info": { "displayName": "Stat", "icon": "chartBubble", "description": "A key figure on a service card (value + label)." },
+  "options": {},
+  "attributes": {
+    "value": { "type": "string", "required": true },
+    "label": { "type": "string" }
+  }
+}

@@ -1,0 +1,63 @@
+---
+/** Service body: points per area of the house, what is included and notes (Strapi rich text). */
+import { renderBlocks } from '../../../lib/blocks';
+import { pad, type Service } from '../../../lib/strapi';
+
+interface Props {
+  service: Service;
+}
+
+const { service } = Astro.props;
+---
+
+<section class="section_service-details">
+      <div class="container-main">
+        <div class="section-gap">
+          <div class="service-details-wrapper">
+            <div class="service-details-side-block">
+              <div class="service-details-header">
+                <div page-scroll-1="" class="section-subtitle-block">
+                  <div class="subtitle-dot"></div>
+                  <div class="subtitle-text">(02) What’s included</div>
+                </div>
+                <h2 heading-style-2="" class="heading-style-2">Forty-seven points, written down once.</h2>
+              </div>
+              <div class="service-summary-block max-width-25-rem">
+                <p page-scroll-3="" class="paragraph-main">Agreed at the walkthrough and adjusted whenever you want. Nothing on this list is an upsell — it is simply what the round covers.</p>
+              </div>
+            </div>
+            <div class="service-details-content-block">
+              <div list-scroll="" class="service-details-left-block">
+                {
+                  (service.checklist ?? []).map((area, i) => (
+                    <div class="service-details-card">
+                      <div class="service-details-title-block">
+                        <div class="service-details-number">{pad(i + 1)}</div>
+                        <h3 class="service-details-title">{area.name}</h3>
+                      </div>
+                      <div class="service-details-point">{area.points} points</div>
+                    </div>
+                  ))
+                }
+              </div>
+              <div list-scroll="" class="service-details-included-block">
+                <div class="service-details-included">
+                  <h3 class="heading-style-4">Kitchen</h3>
+                  <div>Every visit · 40–55 minutes</div>
+                </div>
+                <div class="service-line"></div>
+                <div class="service-details-block">
+                  <div class="service-details-text w-richtext" set:html={renderBlocks(service.whatIsIncluded)} />
+                  <div class="service-details-text w-richtext" set:html={renderBlocks(service.includedItems)} />
+                </div>
+                <div class="service-line"></div>
+                <div class="s-blockervice-details">
+                  <div class="service-point"></div>
+                  <div class="service-details w-richtext" set:html={renderBlocks(service.notes)} />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

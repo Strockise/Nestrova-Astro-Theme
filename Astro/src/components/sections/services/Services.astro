@@ -1,0 +1,42 @@
+---
+/** Services page: every published service (Strapi). */
+import ServiceCard from '../../cms/ServiceCard.astro';
+import EmptyList from '../../cms/EmptyList.astro';
+import { getServices } from '../../../lib/strapi';
+
+const services = await getServices();
+---
+
+<section id="services" class="section_services">
+      <div class="container-main">
+        <div class="section-gap">
+          <div class="services-wrapper">
+            <div class="section-heading-block is-flex-mobile">
+              <div class="section-heading-left-block max-width-40-rem">
+                <div page-scroll-1="" class="section-subtitle-block">
+                  <div class="subtitle-dot"></div>
+                  <div class="subtitle-text">(02) What we do</div>
+                </div>
+                <h2 heading-style-2="" class="heading-style-2">Six services that rarely travel alone.</h2>
+              </div>
+              <div class="section-heading-right-block">
+                <p page-scroll-2="" class="paragraph-main section-summary-block">Most households start with one and add the rest within a year. Take them separately or fold the lot into a single standing plan.</p>
+              </div>
+            </div>
+            <div class="services-collection-block">
+              <div class="w-dyn-list">
+                {
+                  services.length ? (
+                    <div role="list" class="services-collection-list is-gap w-dyn-items">
+                      {services.map((item) => <ServiceCard service={item} />)}
+                    </div>
+                  ) : (
+                    <EmptyList />
+                  )
+                }
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
